@@ -54,7 +54,7 @@ public class GmsBrandServiceImpl extends ServiceImpl<GmsBrandMapper, GmsBrand> i
     public void add(GmsBrandDTO addDTO, MultipartFile logo) {
         boolean exists = this.lambdaQuery().eq(GmsBrand::getName, addDTO.getName()).exists();
         if (exists) {
-            throw new BaseException("品牌已存在");
+            throw new BaseException("品牌已存在!");
         }
         GmsBrand gmsBrand = new GmsBrand();
         BeanUtil.copyProperties(addDTO, gmsBrand);

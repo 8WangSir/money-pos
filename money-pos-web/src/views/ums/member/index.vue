@@ -41,7 +41,8 @@
             <el-form-item label="手机号" prop="phone">
                 <el-input v-model="moneyCrud.form.phone" />
             </el-form-item>
-            <el-form-item label="抵用券" prop="coupon">
+
+            <el-form-item label="账户余额(抵用券)" prop="coupon">
                 <ComputeInput v-model="moneyCrud.form.coupon" />
             </el-form-item>
             <el-form-item label="地址">
@@ -80,7 +81,7 @@ const columns = [
     {prop: 'name', label: '会员名称'},
     {prop: 'type', label: '会员类型'},
     {prop: 'phone', label: '手机号码'},
-    {prop: 'coupon', label: '抵用券'},
+    {prop: 'coupon', label: '账户余额(抵用券)'},
     {prop: 'consumeAmount', label: '总消费金额', sortable: 'custom'},
     {prop: 'consumeCoupon', label: '消费抵用券'},
     {prop: 'consumeTimes', label: '消费次数', sortable: 'custom'},
@@ -108,10 +109,16 @@ const rules = {
         {required: true, message: '请输入手机号'},
         {pattern: /^1([38][0-9]|4[014-9]|[59][0-35-9]|6[2567]|7[0-8])\d{8}$/, message: '格式错误'}
     ],
+    accBalance: [
+      {required: true, message: '请输入充值金额', trigger: 'change'},
+      {pattern: /^(0|[1-9]\d*)(\.\d+)?$/, message: '仅支持0和正数'}
+    ],
     coupon: [
         {required: true, message: '请输入抵用券', trigger: 'change'},
         {pattern: /^(0|[1-9]\d*)(\.\d+)?$/, message: '仅支持0和正数'}
     ]
+
+
 }
 const moneyCrud = ref(new MoneyCrud({
     columns,

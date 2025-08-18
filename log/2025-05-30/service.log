@@ -1,0 +1,1206 @@
+1748582389652|money> 2025-05-30 12:19:49.657 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582389652|money> 2025-05-30 12:19:49.657 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748582389652|money> 2025-05-30 12:19:49.671 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582389685|money> 2025-05-30 12:19:49.688 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582389685|money> 2025-05-30 12:19:49.688 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582389685|money> 2025-05-30 12:19:49.697 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582389767|money> 2025-05-30 12:19:49.774 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582389767|money> 2025-05-30 12:19:49.774 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748582389767|money> 2025-05-30 12:19:49.784 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582389792|money> 2025-05-30 12:19:49.795 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582389792|money> 2025-05-30 12:19:49.795 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748582389792|money> 2025-05-30 12:19:49.803 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582408663|money> 2025-05-30 12:20:08.664 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582408663|money> 2025-05-30 12:20:08.664 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582408663|money> 2025-05-30 12:20:08.680 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582408754|money> 2025-05-30 12:20:08.759 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582408754|money> 2025-05-30 12:20:08.759 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748582408754|money> 2025-05-30 12:20:08.768 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582416464|money> 2025-05-30 12:20:16.465 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582416464|money> 2025-05-30 12:20:16.465 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582416464|money> 2025-05-30 12:20:16.476 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582416569|money> 2025-05-30 12:20:16.572 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582416569|money> 2025-05-30 12:20:16.572 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/roles/all
+1748582416569|money> 2025-05-30 12:20:16.588 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582416605|money> 2025-05-30 12:20:16.609 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582416605|money> 2025-05-30 12:20:16.609 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/users
+1748582416605|money> 2025-05-30 12:20:16.614 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582430482|money> 2025-05-30 12:20:30.485 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582430482|money> 2025-05-30 12:20:30.485 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582430482|money> 2025-05-30 12:20:30.497 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582430578|money> 2025-05-30 12:20:30.582 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582430578|money> 2025-05-30 12:20:30.582 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/permissions
+1748582430578|money> 2025-05-30 12:20:30.588 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582430682|money> 2025-05-30 12:20:30.677 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582430682|money> 2025-05-30 12:20:30.677 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/roles
+1748582430682|money> 2025-05-30 12:20:30.677 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582436697|money> 2025-05-30 12:20:36.694 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582436697|money> 2025-05-30 12:20:36.694 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582436697|money> 2025-05-30 12:20:36.711 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582436761|money> 2025-05-30 12:20:36.767 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582436761|money> 2025-05-30 12:20:36.767 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748582436761|money> 2025-05-30 12:20:36.774 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582436788|money> 2025-05-30 12:20:36.789 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582436788|money> 2025-05-30 12:20:36.789 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748582436788|money> 2025-05-30 12:20:36.800 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582445151|money> 2025-05-30 12:20:46.459 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582445151|money> 2025-05-30 12:20:46.459 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582445151|money> 2025-05-30 12:20:46.473 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582446257|money> 2025-05-30 12:20:46.479 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582446257|money> 2025-05-30 12:20:46.479 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582446257|money> 2025-05-30 12:20:46.487 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582446516|money> 2025-05-30 12:20:46.519 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582446516|money> 2025-05-30 12:20:46.519 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748582446516|money> 2025-05-30 12:20:46.531 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582446539|money> 2025-05-30 12:20:46.537 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582446539|money> 2025-05-30 12:20:46.537 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748582446539|money> 2025-05-30 12:20:46.550 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582451206|money> 2025-05-30 12:20:51.208 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582451206|money> 2025-05-30 12:20:51.208 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 DELETE /money-pos/ums/member
+1748582451206|money> 2025-05-30 12:20:51.220 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582451237|money> 2025-05-30 12:20:51.240 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582451237|money> 2025-05-30 12:20:51.240 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748582451237|money> 2025-05-30 12:20:51.248 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582452892|money> 2025-05-30 12:20:52.901 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582452892|money> 2025-05-30 12:20:52.901 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748582452892|money> 2025-05-30 12:20:52.915 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582452930|money> 2025-05-30 12:20:52.936 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582452930|money> 2025-05-30 12:20:52.936 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748582452930|money> 2025-05-30 12:20:52.943 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582452954|money> 2025-05-30 12:20:52.957 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582452954|money> 2025-05-30 12:20:52.957 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748582452954|money> 2025-05-30 12:20:52.971 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582475910|money> 2025-05-30 12:21:15.913 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582475910|money> 2025-05-30 12:21:15.913 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748582475910|money> 2025-05-30 12:21:15.930 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582476710|money> 2025-05-30 12:21:16.716 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582476710|money> 2025-05-30 12:21:16.716 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748582476710|money> 2025-05-30 12:21:16.735 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582479079|money> 2025-05-30 12:21:19.084 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582479079|money> 2025-05-30 12:21:19.084 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/ums/member
+1748582479079|money> 2025-05-30 12:21:19.104 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582479128|money> 2025-05-30 12:21:19.127 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582479128|money> 2025-05-30 12:21:19.127 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748582479128|money> 2025-05-30 12:21:19.139 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582483368|money> 2025-05-30 12:21:23.369 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582483368|money> 2025-05-30 12:21:23.369 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582483368|money> 2025-05-30 12:21:23.379 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582483552|money> 2025-05-30 12:21:23.557 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582483552|money> 2025-05-30 12:21:23.557 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582483552|money> 2025-05-30 12:21:23.557 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748582483552|money> 2025-05-30 12:21:23.557 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748582483552|money> 2025-05-30 12:21:23.568 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582483552|money> 2025-05-30 12:21:23.568 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582483581|money> 2025-05-30 12:21:23.582 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582483581|money> 2025-05-30 12:21:23.582 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748582483581|money> 2025-05-30 12:21:23.595 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582483601|money> 2025-05-30 12:21:23.595 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582483601|money> 2025-05-30 12:21:23.595 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748582483601|money> 2025-05-30 12:21:23.610 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582483621|money> 2025-05-30 12:21:23.610 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582483621|money> 2025-05-30 12:21:23.610 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748582483621|money> 2025-05-30 12:21:23.626 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582536183|money> 2025-05-30 12:22:16.196 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582536183|money> 2025-05-30 12:22:16.196 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 PUT /money-pos/gms/goods
+1748582536183|money> 2025-05-30 12:22:16.210 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582536237|money> 2025-05-30 12:22:16.232 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582536237|money> 2025-05-30 12:22:16.232 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748582536237|money> 2025-05-30 12:22:16.247 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582856240|money> 2025-05-30 12:27:36.249 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582856240|money> 2025-05-30 12:27:36.249 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 PUT /money-pos/gms/goods
+1748582856240|money> 2025-05-30 12:27:36.260 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582856280|money> 2025-05-30 12:27:36.279 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582856280|money> 2025-05-30 12:27:36.279 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748582856280|money> 2025-05-30 12:27:36.295 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582864492|money> 2025-05-30 12:27:44.494 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582864492|money> 2025-05-30 12:27:44.494 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748582864492|money> 2025-05-30 12:27:44.505 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582864538|money> 2025-05-30 12:27:44.540 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582864538|money> 2025-05-30 12:27:44.540 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748582864538|money> 2025-05-30 12:27:44.547 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748582864574|money> 2025-05-30 12:27:44.574 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748582864574|money> 2025-05-30 12:27:44.574 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748582864574|money> 2025-05-30 12:27:44.582 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583220742|money> 2025-05-30 12:33:40.747 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583220742|money> 2025-05-30 12:33:40.747 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/pos/settleAccounts
+1748583220742|money> 2025-05-30 12:33:40.761 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583220800|money> 2025-05-30 12:33:40.826 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583220800|money> 2025-05-30 12:33:40.826 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748583220800|money> 2025-05-30 12:33:40.839 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583229126|money> 2025-05-30 12:33:49.128 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583229126|money> 2025-05-30 12:33:49.129 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748583229126|money> 2025-05-30 12:33:49.140 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583233699|money> 2025-05-30 12:33:53.701 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583233699|money> 2025-05-30 12:33:53.701 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748583233699|money> 2025-05-30 12:33:53.722 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583233785|money> 2025-05-30 12:33:53.791 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583233785|money> 2025-05-30 12:33:53.791 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748583233785|money> 2025-05-30 12:33:53.791 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583233805|money> 2025-05-30 12:33:53.807 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583233805|money> 2025-05-30 12:33:53.807 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order
+1748583233805|money> 2025-05-30 12:33:53.812 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583233831|money> 2025-05-30 12:33:53.845 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583233831|money> 2025-05-30 12:33:53.845 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/count
+1748583233831|money> 2025-05-30 12:33:53.853 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583244738|money> 2025-05-30 12:34:04.741 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583244738|money> 2025-05-30 12:34:04.741 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748583244738|money> 2025-05-30 12:34:04.747 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583244774|money> 2025-05-30 12:34:04.778 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583244774|money> 2025-05-30 12:34:04.778 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748583244774|money> 2025-05-30 12:34:04.780 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583244810|money> 2025-05-30 12:34:04.810 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583244810|money> 2025-05-30 12:34:04.810 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748583244810|money> 2025-05-30 12:34:04.815 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583248817|money> 2025-05-30 12:34:08.816 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583248817|money> 2025-05-30 12:34:08.816 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748583248817|money> 2025-05-30 12:34:08.833 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583248862|money> 2025-05-30 12:34:08.864 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583248862|money> 2025-05-30 12:34:08.864 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748583248862|money> 2025-05-30 12:34:08.876 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748583248885|money> 2025-05-30 12:34:08.885 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748583248885|money> 2025-05-30 12:34:08.885 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748583248885|money> 2025-05-30 12:34:08.891 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585021539|money> 2025-05-30 13:03:41.542 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585021539|money> 2025-05-30 13:03:41.542 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748585021539|money> 2025-05-30 13:03:41.559 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585021571|money> 2025-05-30 13:03:41.573 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585021571|money> 2025-05-30 13:03:41.573 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585021571|money> 2025-05-30 13:03:41.581 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585021667|money> 2025-05-30 13:03:41.670 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585021667|money> 2025-05-30 13:03:41.670 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585021667|money> 2025-05-30 13:03:41.677 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585021687|money> 2025-05-30 13:03:41.690 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585021687|money> 2025-05-30 13:03:41.690 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585021687|money> 2025-05-30 13:03:41.696 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585148132|money> 2025-05-30 13:05:48.139 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585148132|money> 2025-05-30 13:05:48.139 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748585148132|money> 2025-05-30 13:05:48.153 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585148164|money> 2025-05-30 13:05:48.157 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585148164|money> 2025-05-30 13:05:48.157 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748585148164|money> 2025-05-30 13:05:48.173 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585148193|money> 2025-05-30 13:05:48.191 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585148193|money> 2025-05-30 13:05:48.191 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748585148193|money> 2025-05-30 13:05:48.219 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585154144|money> 2025-05-30 13:05:54.146 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585154144|money> 2025-05-30 13:05:54.146 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585154144|money> 2025-05-30 13:05:54.156 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585154214|money> 2025-05-30 13:05:54.218 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585154214|money> 2025-05-30 13:05:54.218 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585154214|money> 2025-05-30 13:05:54.218 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748585154214|money> 2025-05-30 13:05:54.218 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748585154214|money> 2025-05-30 13:05:54.226 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585154214|money> 2025-05-30 13:05:54.226 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585154240|money> 2025-05-30 13:05:54.234 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585154240|money> 2025-05-30 13:05:54.242 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748585154240|money> 2025-05-30 13:05:54.242 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585154258|money> 2025-05-30 13:05:54.253 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585154258|money> 2025-05-30 13:05:54.253 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585154258|money> 2025-05-30 13:05:54.260 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585154277|money> 2025-05-30 13:05:54.276 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585154277|money> 2025-05-30 13:05:54.276 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748585154277|money> 2025-05-30 13:05:54.276 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585160138|money> 2025-05-30 13:06:00.139 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585160138|money> 2025-05-30 13:06:00.139 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585160138|money> 2025-05-30 13:06:00.158 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585160213|money> 2025-05-30 13:06:00.213 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585160213|money> 2025-05-30 13:06:00.213 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748585160213|money> 2025-05-30 13:06:00.223 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585160237|money> 2025-05-30 13:06:00.239 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585160237|money> 2025-05-30 13:06:00.239 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748585160237|money> 2025-05-30 13:06:00.240 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585160897|money> 2025-05-30 13:06:00.897 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585160897|money> 2025-05-30 13:06:00.897 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585160897|money> 2025-05-30 13:06:00.914 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585160955|money> 2025-05-30 13:06:00.957 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585160955|money> 2025-05-30 13:06:00.957 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585160955|money> 2025-05-30 13:06:00.962 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585160971|money> 2025-05-30 13:06:00.969 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585160971|money> 2025-05-30 13:06:00.969 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585160971|money> 2025-05-30 13:06:00.975 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585202709|money> 2025-05-30 13:06:42.711 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585202709|money> 2025-05-30 13:06:42.711 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585202709|money> 2025-05-30 13:06:42.730 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585213165|money> 2025-05-30 13:06:53.169 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585213165|money> 2025-05-30 13:06:53.169 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585213165|money> 2025-05-30 13:06:53.183 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585213208|money> 2025-05-30 13:06:53.211 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585213208|money> 2025-05-30 13:06:53.212 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748585213208|money> 2025-05-30 13:06:53.218 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585213246|money> 2025-05-30 13:06:53.239 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585213246|money> 2025-05-30 13:06:53.239 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748585213246|money> 2025-05-30 13:06:53.252 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585226140|money> 2025-05-30 13:07:06.144 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585226140|money> 2025-05-30 13:07:06.144 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585226140|money> 2025-05-30 13:07:06.165 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585226207|money> 2025-05-30 13:07:06.209 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585226207|money> 2025-05-30 13:07:06.209 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585226207|money> 2025-05-30 13:07:06.223 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585226230|money> 2025-05-30 13:07:06.232 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585226230|money> 2025-05-30 13:07:06.232 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585226230|money> 2025-05-30 13:07:06.243 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585605702|money> 2025-05-30 13:13:25.704 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585605702|money> 2025-05-30 13:13:25.704 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585605702|money> 2025-05-30 13:13:25.718 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585606478|money> 2025-05-30 13:13:26.479 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585606478|money> 2025-05-30 13:13:26.479 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585606478|money> 2025-05-30 13:13:26.500 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585607617|money> 2025-05-30 13:13:27.619 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585607617|money> 2025-05-30 13:13:27.619 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585607617|money> 2025-05-30 13:13:27.632 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585607659|money> 2025-05-30 13:13:27.664 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585607659|money> 2025-05-30 13:13:27.664 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748585607659|money> 2025-05-30 13:13:27.667 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585607685|money> 2025-05-30 13:13:27.673 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585607685|money> 2025-05-30 13:13:27.673 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748585607685|money> 2025-05-30 13:13:27.695 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585615764|money> 2025-05-30 13:13:35.765 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585615764|money> 2025-05-30 13:13:35.765 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585615764|money> 2025-05-30 13:13:35.765 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585615795|money> 2025-05-30 13:13:35.799 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585615795|money> 2025-05-30 13:13:35.799 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748585615795|money> 2025-05-30 13:13:35.807 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585616661|money> 2025-05-30 13:13:36.660 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585616661|money> 2025-05-30 13:13:36.660 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585616661|money> 2025-05-30 13:13:36.678 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585616735|money> 2025-05-30 13:13:36.739 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585616735|money> 2025-05-30 13:13:36.739 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585616735|money> 2025-05-30 13:13:36.739 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585616760|money> 2025-05-30 13:13:36.755 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585616760|money> 2025-05-30 13:13:36.755 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order
+1748585616760|money> 2025-05-30 13:13:36.768 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585616798|money> 2025-05-30 13:13:36.798 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585616798|money> 2025-05-30 13:13:36.798 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/count
+1748585616798|money> 2025-05-30 13:13:36.818 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585620193|money> 2025-05-30 13:13:40.195 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585620193|money> 2025-05-30 13:13:40.195 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585620193|money> 2025-05-30 13:13:40.202 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585620236|money> 2025-05-30 13:13:40.241 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585620236|money> 2025-05-30 13:13:40.241 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585620236|money> 2025-05-30 13:13:40.253 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585620259|money> 2025-05-30 13:13:40.260 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585620259|money> 2025-05-30 13:13:40.260 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585620259|money> 2025-05-30 13:13:40.268 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585620278|money> 2025-05-30 13:13:40.280 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585620278|money> 2025-05-30 13:13:40.280 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/detail
+1748585620278|money> 2025-05-30 13:13:40.286 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585652472|money> 2025-05-30 13:14:12.469 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585652472|money> 2025-05-30 13:14:12.469 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585652472|money> 2025-05-30 13:14:12.483 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585652504|money> 2025-05-30 13:14:12.511 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585652504|money> 2025-05-30 13:14:12.511 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748585652504|money> 2025-05-30 13:14:12.519 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585657483|money> 2025-05-30 13:14:17.476 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585657483|money> 2025-05-30 13:14:17.476 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/auth/logout
+1748585657483|money> 2025-05-30 13:14:17.507 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585660090|money> 2025-05-30 13:14:20.094 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585660090|money> 2025-05-30 13:14:20.094 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/auth/login
+1748585660196|money> 2025-05-30 13:14:20.198 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585660196|money> 2025-05-30 13:14:20.199 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748585660196|money> 2025-05-30 13:14:20.205 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585660222|money> 2025-05-30 13:14:20.219 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585660222|money> 2025-05-30 13:14:20.219 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585660222|money> 2025-05-30 13:14:20.228 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585660265|money> 2025-05-30 13:14:20.268 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585660265|money> 2025-05-30 13:14:20.268 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748585660265|money> 2025-05-30 13:14:20.274 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585662178|money> 2025-05-30 13:14:22.180 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585662178|money> 2025-05-30 13:14:22.180 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585662178|money> 2025-05-30 13:14:22.201 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585662270|money> 2025-05-30 13:14:22.273 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585662270|money> 2025-05-30 13:14:22.274 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/roles/all
+1748585662270|money> 2025-05-30 13:14:22.283 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585662295|money> 2025-05-30 13:14:22.283 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585662295|money> 2025-05-30 13:14:22.283 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/users
+1748585662295|money> 2025-05-30 13:14:22.311 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585669913|money> 2025-05-30 13:14:29.914 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585669913|money> 2025-05-30 13:14:29.914 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585669913|money> 2025-05-30 13:14:29.934 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585669987|money> 2025-05-30 13:14:29.992 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585669987|money> 2025-05-30 13:14:29.993 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748585669987|money> 2025-05-30 13:14:30.010 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585670027|money> 2025-05-30 13:14:30.022 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585670027|money> 2025-05-30 13:14:30.022 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748585670027|money> 2025-05-30 13:14:30.031 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585671601|money> 2025-05-30 13:14:31.598 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585671601|money> 2025-05-30 13:14:31.598 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585671601|money> 2025-05-30 13:14:31.619 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585671655|money> 2025-05-30 13:14:31.658 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585671655|money> 2025-05-30 13:14:31.658 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585671655|money> 2025-05-30 13:14:31.665 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585671672|money> 2025-05-30 13:14:31.673 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585671672|money> 2025-05-30 13:14:31.673 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585671672|money> 2025-05-30 13:14:31.683 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585743472|money> 2025-05-30 13:15:43.476 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585743472|money> 2025-05-30 13:15:43.476 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748585743472|money> 2025-05-30 13:15:43.484 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585743494|money> 2025-05-30 13:15:43.494 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585743494|money> 2025-05-30 13:15:43.494 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748585743494|money> 2025-05-30 13:15:43.500 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585743513|money> 2025-05-30 13:15:43.516 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585743513|money> 2025-05-30 13:15:43.516 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748585743518|money> 2025-05-30 13:15:43.522 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585743518|money> 2025-05-30 13:15:43.522 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748585743513|money> 2025-05-30 13:15:43.529 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585743518|money> 2025-05-30 13:15:43.531 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585743539|money> 2025-05-30 13:15:43.541 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585743539|money> 2025-05-30 13:15:43.541 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748585743539|money> 2025-05-30 13:15:43.548 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585743552|money> 2025-05-30 13:15:43.554 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585743552|money> 2025-05-30 13:15:43.554 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748585743552|money> 2025-05-30 13:15:43.561 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585884098|money> 2025-05-30 13:18:04.101 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585884098|money> 2025-05-30 13:18:04.101 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585884098|money> 2025-05-30 13:18:04.112 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585884117|money> 2025-05-30 13:18:04.119 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585884117|money> 2025-05-30 13:18:04.119 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585884117|money> 2025-05-30 13:18:04.124 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585898447|money> 2025-05-30 13:18:18.448 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585898447|money> 2025-05-30 13:18:18.448 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585898447|money> 2025-05-30 13:18:18.455 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585898511|money> 2025-05-30 13:18:18.515 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585898511|money> 2025-05-30 13:18:18.515 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585898511|money> 2025-05-30 13:18:18.515 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748585898511|money> 2025-05-30 13:18:18.515 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748585898511|money> 2025-05-30 13:18:18.525 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585898511|money> 2025-05-30 13:18:18.525 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585898534|money> 2025-05-30 13:18:18.535 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585898534|money> 2025-05-30 13:18:18.535 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748585898534|money> 2025-05-30 13:18:18.542 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585898546|money> 2025-05-30 13:18:18.547 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585898546|money> 2025-05-30 13:18:18.547 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585898546|money> 2025-05-30 13:18:18.554 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585898560|money> 2025-05-30 13:18:18.561 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585898560|money> 2025-05-30 13:18:18.561 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748585898560|money> 2025-05-30 13:18:18.570 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585899064|money> 2025-05-30 13:18:19.066 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585899064|money> 2025-05-30 13:18:19.066 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585899064|money> 2025-05-30 13:18:19.073 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585899093|money> 2025-05-30 13:18:19.095 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585899093|money> 2025-05-30 13:18:19.095 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585899093|money> 2025-05-30 13:18:19.101 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585899106|money> 2025-05-30 13:18:19.107 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585899106|money> 2025-05-30 13:18:19.107 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585899106|money> 2025-05-30 13:18:19.113 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585901204|money> 2025-05-30 13:18:21.206 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585901204|money> 2025-05-30 13:18:21.206 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748585901204|money> 2025-05-30 13:18:21.215 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585901227|money> 2025-05-30 13:18:21.228 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585901227|money> 2025-05-30 13:18:21.228 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585901227|money> 2025-05-30 13:18:21.235 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585901297|money> 2025-05-30 13:18:21.301 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585901297|money> 2025-05-30 13:18:21.301 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585901297|money> 2025-05-30 13:18:21.307 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585901316|money> 2025-05-30 13:18:21.314 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585901316|money> 2025-05-30 13:18:21.314 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585901316|money> 2025-05-30 13:18:21.322 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585923387|money> 2025-05-30 13:18:43.380 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585923387|money> 2025-05-30 13:18:43.380 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/auth/logout
+1748585923387|money> 2025-05-30 13:18:43.411 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585924358|money> 2025-05-30 13:18:44.359 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585924358|money> 2025-05-30 13:18:44.359 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/auth/login
+1748585924441|money> 2025-05-30 13:18:44.442 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585924441|money> 2025-05-30 13:18:44.442 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748585924441|money> 2025-05-30 13:18:44.448 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585924458|money> 2025-05-30 13:18:44.456 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585924458|money> 2025-05-30 13:18:44.456 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585924458|money> 2025-05-30 13:18:44.463 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585924498|money> 2025-05-30 13:18:44.501 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585924498|money> 2025-05-30 13:18:44.502 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748585924498|money> 2025-05-30 13:18:44.505 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585926667|money> 2025-05-30 13:18:46.669 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585926667|money> 2025-05-30 13:18:46.669 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585926667|money> 2025-05-30 13:18:46.681 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585926725|money> 2025-05-30 13:18:46.728 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585926725|money> 2025-05-30 13:18:46.728 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585926725|money> 2025-05-30 13:18:46.736 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585926741|money> 2025-05-30 13:18:46.743 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585926741|money> 2025-05-30 13:18:46.743 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585926741|money> 2025-05-30 13:18:46.752 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585946905|money> 2025-05-30 13:19:06.907 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585946905|money> 2025-05-30 13:19:06.907 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748585946905|money> 2025-05-30 13:19:06.915 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585946925|money> 2025-05-30 13:19:06.926 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585946925|money> 2025-05-30 13:19:06.926 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585946925|money> 2025-05-30 13:19:06.931 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585947139|money> 2025-05-30 13:19:07.142 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585947139|money> 2025-05-30 13:19:07.142 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585947139|money> 2025-05-30 13:19:07.150 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585947157|money> 2025-05-30 13:19:07.159 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585947157|money> 2025-05-30 13:19:07.159 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585947157|money> 2025-05-30 13:19:07.166 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585949936|money> 2025-05-30 13:19:09.937 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585949936|money> 2025-05-30 13:19:09.937 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585949936|money> 2025-05-30 13:19:09.946 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585949985|money> 2025-05-30 13:19:09.991 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585949985|money> 2025-05-30 13:19:09.991 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748585949985|money> 2025-05-30 13:19:10.000 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585952986|money> 2025-05-30 13:19:12.988 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585952986|money> 2025-05-30 13:19:12.989 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585952986|money> 2025-05-30 13:19:12.998 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585953128|money> 2025-05-30 13:19:13.132 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585953128|money> 2025-05-30 13:19:13.132 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748585953128|money> 2025-05-30 13:19:13.139 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585953157|money> 2025-05-30 13:19:13.150 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585953157|money> 2025-05-30 13:19:13.150 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748585953157|money> 2025-05-30 13:19:13.166 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585954501|money> 2025-05-30 13:19:14.502 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585954501|money> 2025-05-30 13:19:14.502 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748585954501|money> 2025-05-30 13:19:14.518 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585954552|money> 2025-05-30 13:19:14.555 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585954552|money> 2025-05-30 13:19:14.555 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748585954552|money> 2025-05-30 13:19:14.561 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585954569|money> 2025-05-30 13:19:14.567 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585954569|money> 2025-05-30 13:19:14.567 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748585954569|money> 2025-05-30 13:19:14.574 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585955397|money> 2025-05-30 13:19:15.402 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585955397|money> 2025-05-30 13:19:15.402 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748585955397|money> 2025-05-30 13:19:15.414 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585955427|money> 2025-05-30 13:19:15.430 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585955427|money> 2025-05-30 13:19:15.431 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748585955427|money> 2025-05-30 13:19:15.435 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748585955445|money> 2025-05-30 13:19:15.442 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748585955445|money> 2025-05-30 13:19:15.442 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748585955445|money> 2025-05-30 13:19:15.455 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586008378|money> 2025-05-30 13:20:08.385 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586008378|money> 2025-05-30 13:20:08.385 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586008378|money> 2025-05-30 13:20:08.392 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586008397|money> 2025-05-30 13:20:08.399 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586008397|money> 2025-05-30 13:20:08.400 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586008397|money> 2025-05-30 13:20:08.405 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586038448|money> 2025-05-30 13:20:38.453 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586038448|money> 2025-05-30 13:20:38.453 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586038448|money> 2025-05-30 13:20:38.461 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586038467|money> 2025-05-30 13:20:38.469 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586038467|money> 2025-05-30 13:20:38.469 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586038467|money> 2025-05-30 13:20:38.474 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586046442|money> 2025-05-30 13:20:46.446 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586046442|money> 2025-05-30 13:20:46.446 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748586046442|money> 2025-05-30 13:20:46.456 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586046471|money> 2025-05-30 13:20:46.473 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586046471|money> 2025-05-30 13:20:46.473 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748586046471|money> 2025-05-30 13:20:46.477 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586046494|money> 2025-05-30 13:20:46.493 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586046494|money> 2025-05-30 13:20:46.493 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748586046494|money> 2025-05-30 13:20:46.502 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586149621|money> 2025-05-30 13:22:29.627 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586149621|money> 2025-05-30 13:22:29.627 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748586149621|money> 2025-05-30 13:22:29.641 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586149650|money> 2025-05-30 13:22:29.653 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586149650|money> 2025-05-30 13:22:29.653 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748586149650|money> 2025-05-30 13:22:29.660 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586149665|money> 2025-05-30 13:22:29.668 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586149665|money> 2025-05-30 13:22:29.668 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748586149665|money> 2025-05-30 13:22:29.676 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586176069|money> 2025-05-30 13:22:56.073 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586176069|money> 2025-05-30 13:22:56.073 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586176069|money> 2025-05-30 13:22:56.081 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586176087|money> 2025-05-30 13:22:56.088 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586176087|money> 2025-05-30 13:22:56.088 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586176087|money> 2025-05-30 13:22:56.093 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586189176|money> 2025-05-30 13:23:09.180 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586189176|money> 2025-05-30 13:23:09.181 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748586189176|money> 2025-05-30 13:23:09.194 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586189204|money> 2025-05-30 13:23:09.206 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586189204|money> 2025-05-30 13:23:09.206 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748586189204|money> 2025-05-30 13:23:09.222 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586189230|money> 2025-05-30 13:23:09.222 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586189230|money> 2025-05-30 13:23:09.222 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748586189230|money> 2025-05-30 13:23:09.234 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586201863|money> 2025-05-30 13:23:21.864 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586201863|money> 2025-05-30 13:23:21.864 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586201863|money> 2025-05-30 13:23:21.881 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586201909|money> 2025-05-30 13:23:21.915 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586201909|money> 2025-05-30 13:23:21.915 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586201909|money> 2025-05-30 13:23:21.920 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586201948|money> 2025-05-30 13:23:21.952 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586201948|money> 2025-05-30 13:23:21.952 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586201948|money> 2025-05-30 13:23:21.958 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586210294|money> 2025-05-30 13:23:30.296 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586210294|money> 2025-05-30 13:23:30.296 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586210294|money> 2025-05-30 13:23:30.317 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586210637|money> 2025-05-30 13:23:30.641 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586210637|money> 2025-05-30 13:23:30.641 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586210637|money> 2025-05-30 13:23:30.641 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586210637|money> 2025-05-30 13:23:30.644 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586210637|money> 2025-05-30 13:23:30.656 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586210637|money> 2025-05-30 13:23:30.656 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586210665|money> 2025-05-30 13:23:30.663 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586210665|money> 2025-05-30 13:23:30.663 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586210665|money> 2025-05-30 13:23:30.678 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586210690|money> 2025-05-30 13:23:30.684 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586210690|money> 2025-05-30 13:23:30.684 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586210690|money> 2025-05-30 13:23:30.712 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586210720|money> 2025-05-30 13:23:30.719 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586210720|money> 2025-05-30 13:23:30.719 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586210720|money> 2025-05-30 13:23:30.750 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586288411|money> 2025-05-30 13:24:48.413 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586288411|money> 2025-05-30 13:24:48.413 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 DELETE /money-pos/gms/goods
+1748586288411|money> 2025-05-30 13:24:48.434 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586288463|money> 2025-05-30 13:24:48.461 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586288463|money> 2025-05-30 13:24:48.461 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586288463|money> 2025-05-30 13:24:48.475 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586291574|money> 2025-05-30 13:24:51.572 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586291574|money> 2025-05-30 13:24:51.572 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 DELETE /money-pos/gms/goods
+1748586291574|money> 2025-05-30 13:24:51.593 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586291617|money> 2025-05-30 13:24:51.620 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586291617|money> 2025-05-30 13:24:51.620 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586291617|money> 2025-05-30 13:24:51.635 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586294755|money> 2025-05-30 13:24:54.754 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586294755|money> 2025-05-30 13:24:54.754 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 DELETE /money-pos/gms/goods
+1748586294755|money> 2025-05-30 13:24:54.768 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586294782|money> 2025-05-30 13:24:54.782 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586294782|money> 2025-05-30 13:24:54.782 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586294782|money> 2025-05-30 13:24:54.803 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586298044|money> 2025-05-30 13:24:58.045 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586298044|money> 2025-05-30 13:24:58.045 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 DELETE /money-pos/gms/goods
+1748586298044|money> 2025-05-30 13:24:58.066 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586298083|money> 2025-05-30 13:24:58.080 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586298083|money> 2025-05-30 13:24:58.080 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586298083|money> 2025-05-30 13:24:58.101 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586358985|money> 2025-05-30 13:25:58.991 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586358985|money> 2025-05-30 13:25:58.991 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586358985|money> 2025-05-30 13:25:58.991 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586358985|money> 2025-05-30 13:25:58.991 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586358985|money> 2025-05-30 13:25:58.999 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586358985|money> 2025-05-30 13:25:58.999 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586359007|money> 2025-05-30 13:25:59.013 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586359007|money> 2025-05-30 13:25:59.013 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586359007|money> 2025-05-30 13:25:59.019 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586359023|money> 2025-05-30 13:25:59.023 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586359023|money> 2025-05-30 13:25:59.023 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586359023|money> 2025-05-30 13:25:59.029 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586359034|money> 2025-05-30 13:25:59.035 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586359034|money> 2025-05-30 13:25:59.035 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586359034|money> 2025-05-30 13:25:59.040 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586390851|money> 2025-05-30 13:26:30.859 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586390851|money> 2025-05-30 13:26:30.859 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/gms/goods
+1748586390851|money> 2025-05-30 13:26:30.878 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586390938|money> 2025-05-30 13:26:30.937 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586390938|money> 2025-05-30 13:26:30.937 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586390938|money> 2025-05-30 13:26:30.948 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586393239|money> 2025-05-30 13:26:33.240 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586393239|money> 2025-05-30 13:26:33.240 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586393239|money> 2025-05-30 13:26:33.259 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586393295|money> 2025-05-30 13:26:33.297 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586393295|money> 2025-05-30 13:26:33.297 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586393295|money> 2025-05-30 13:26:33.305 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586393313|money> 2025-05-30 13:26:33.315 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586393313|money> 2025-05-30 13:26:33.315 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586393313|money> 2025-05-30 13:26:33.322 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586399701|money> 2025-05-30 13:26:39.704 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586399701|money> 2025-05-30 13:26:39.704 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586399701|money> 2025-05-30 13:26:39.717 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586399742|money> 2025-05-30 13:26:39.746 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586399742|money> 2025-05-30 13:26:39.746 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586399742|money> 2025-05-30 13:26:39.753 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586399763|money> 2025-05-30 13:26:39.760 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586399763|money> 2025-05-30 13:26:39.760 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586399763|money> 2025-05-30 13:26:39.770 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586416124|money> 2025-05-30 13:26:56.123 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586416124|money> 2025-05-30 13:26:56.123 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586416124|money> 2025-05-30 13:26:56.137 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586416162|money> 2025-05-30 13:26:56.164 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586416162|money> 2025-05-30 13:26:56.164 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586416162|money> 2025-05-30 13:26:56.170 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586416181|money> 2025-05-30 13:26:56.170 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586416181|money> 2025-05-30 13:26:56.170 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586416181|money> 2025-05-30 13:26:56.192 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586421302|money> 2025-05-30 13:27:01.304 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586421302|money> 2025-05-30 13:27:01.305 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586421302|money> 2025-05-30 13:27:01.321 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586421366|money> 2025-05-30 13:27:01.370 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586421366|money> 2025-05-30 13:27:01.370 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586421366|money> 2025-05-30 13:27:01.370 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586421366|money> 2025-05-30 13:27:01.370 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586421366|money> 2025-05-30 13:27:01.378 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586421366|money> 2025-05-30 13:27:01.378 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586421391|money> 2025-05-30 13:27:01.392 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586421391|money> 2025-05-30 13:27:01.392 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586421391|money> 2025-05-30 13:27:01.410 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586421417|money> 2025-05-30 13:27:01.413 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586421417|money> 2025-05-30 13:27:01.413 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586421417|money> 2025-05-30 13:27:01.420 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586421438|money> 2025-05-30 13:27:01.439 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586421438|money> 2025-05-30 13:27:01.439 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586421438|money> 2025-05-30 13:27:01.454 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586425411|money> 2025-05-30 13:27:05.413 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586425411|money> 2025-05-30 13:27:05.413 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586425411|money> 2025-05-30 13:27:05.418 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586425442|money> 2025-05-30 13:27:05.446 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586425442|money> 2025-05-30 13:27:05.446 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586425442|money> 2025-05-30 13:27:05.456 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586425463|money> 2025-05-30 13:27:05.464 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586425463|money> 2025-05-30 13:27:05.464 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586425463|money> 2025-05-30 13:27:05.470 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586483078|money> 2025-05-30 13:28:03.069 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586483078|money> 2025-05-30 13:28:03.069 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586483078|money> 2025-05-30 13:28:03.094 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586483127|money> 2025-05-30 13:28:03.129 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586483127|money> 2025-05-30 13:28:03.129 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586483127|money> 2025-05-30 13:28:03.129 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586483127|money> 2025-05-30 13:28:03.129 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586483127|money> 2025-05-30 13:28:03.143 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586483127|money> 2025-05-30 13:28:03.143 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586483159|money> 2025-05-30 13:28:03.151 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586483159|money> 2025-05-30 13:28:03.151 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586483159|money> 2025-05-30 13:28:03.170 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586483174|money> 2025-05-30 13:28:03.170 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586483174|money> 2025-05-30 13:28:03.170 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586483174|money> 2025-05-30 13:28:03.184 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586483191|money> 2025-05-30 13:28:03.184 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586483191|money> 2025-05-30 13:28:03.184 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586483191|money> 2025-05-30 13:28:03.200 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586609638|money> 2025-05-30 13:30:09.645 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586609638|money> 2025-05-30 13:30:09.645 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586609638|money> 2025-05-30 13:30:09.645 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586609638|money> 2025-05-30 13:30:09.645 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586609638|money> 2025-05-30 13:30:09.653 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586609638|money> 2025-05-30 13:30:09.653 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586609657|money> 2025-05-30 13:30:09.659 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586609657|money> 2025-05-30 13:30:09.659 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586609657|money> 2025-05-30 13:30:09.664 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586609668|money> 2025-05-30 13:30:09.670 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586609668|money> 2025-05-30 13:30:09.670 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586609668|money> 2025-05-30 13:30:09.675 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586609680|money> 2025-05-30 13:30:09.682 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586609680|money> 2025-05-30 13:30:09.682 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586609680|money> 2025-05-30 13:30:09.687 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586614414|money> 2025-05-30 13:30:14.416 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586614414|money> 2025-05-30 13:30:14.416 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586614414|money> 2025-05-30 13:30:14.424 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586614499|money> 2025-05-30 13:30:14.502 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586614499|money> 2025-05-30 13:30:14.502 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586614499|money> 2025-05-30 13:30:14.513 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586614520|money> 2025-05-30 13:30:14.522 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586614520|money> 2025-05-30 13:30:14.522 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order
+1748586614520|money> 2025-05-30 13:30:14.531 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586614544|money> 2025-05-30 13:30:14.554 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586614544|money> 2025-05-30 13:30:14.554 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/count
+1748586614544|money> 2025-05-30 13:30:14.561 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586617443|money> 2025-05-30 13:30:17.445 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586617443|money> 2025-05-30 13:30:17.445 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586617443|money> 2025-05-30 13:30:17.459 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586617491|money> 2025-05-30 13:30:17.495 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586617491|money> 2025-05-30 13:30:17.495 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586617491|money> 2025-05-30 13:30:17.512 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586617520|money> 2025-05-30 13:30:17.522 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586617520|money> 2025-05-30 13:30:17.522 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586617520|money> 2025-05-30 13:30:17.529 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586617997|money> 2025-05-30 13:30:17.999 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586617997|money> 2025-05-30 13:30:17.999 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586617997|money> 2025-05-30 13:30:18.013 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586618049|money> 2025-05-30 13:30:18.052 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586618049|money> 2025-05-30 13:30:18.052 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586618049|money> 2025-05-30 13:30:18.058 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586618065|money> 2025-05-30 13:30:18.065 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586618065|money> 2025-05-30 13:30:18.065 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586618065|money> 2025-05-30 13:30:18.073 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586622902|money> 2025-05-30 13:30:22.904 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586622902|money> 2025-05-30 13:30:22.904 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586622902|money> 2025-05-30 13:30:22.913 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586622934|money> 2025-05-30 13:30:22.937 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586622934|money> 2025-05-30 13:30:22.937 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586622934|money> 2025-05-30 13:30:22.946 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586622954|money> 2025-05-30 13:30:22.953 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586622954|money> 2025-05-30 13:30:22.953 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586622954|money> 2025-05-30 13:30:22.964 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586646709|money> 2025-05-30 13:30:46.710 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586646709|money> 2025-05-30 13:30:46.710 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586646709|money> 2025-05-30 13:30:46.725 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586646760|money> 2025-05-30 13:30:46.765 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586646760|money> 2025-05-30 13:30:46.765 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586646761|money> 2025-05-30 13:30:46.765 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586646761|money> 2025-05-30 13:30:46.765 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586646761|money> 2025-05-30 13:30:46.777 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586646760|money> 2025-05-30 13:30:46.777 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586646785|money> 2025-05-30 13:30:46.788 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586646785|money> 2025-05-30 13:30:46.788 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586646785|money> 2025-05-30 13:30:46.794 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586646804|money> 2025-05-30 13:30:46.801 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586646804|money> 2025-05-30 13:30:46.801 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586646804|money> 2025-05-30 13:30:46.815 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586646822|money> 2025-05-30 13:30:46.822 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586646822|money> 2025-05-30 13:30:46.822 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586646822|money> 2025-05-30 13:30:46.829 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586652974|money> 2025-05-30 13:30:52.982 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586652974|money> 2025-05-30 13:30:52.982 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 PUT /money-pos/gms/goods
+1748586652974|money> 2025-05-30 13:30:52.991 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586653011|money> 2025-05-30 13:30:53.009 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586653011|money> 2025-05-30 13:30:53.009 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586653011|money> 2025-05-30 13:30:53.023 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586654518|money> 2025-05-30 13:30:54.521 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586654518|money> 2025-05-30 13:30:54.521 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586654518|money> 2025-05-30 13:30:54.527 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586654553|money> 2025-05-30 13:30:54.557 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586654553|money> 2025-05-30 13:30:54.557 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586654553|money> 2025-05-30 13:30:54.561 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586654571|money> 2025-05-30 13:30:54.573 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586654571|money> 2025-05-30 13:30:54.573 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586654571|money> 2025-05-30 13:30:54.583 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586669349|money> 2025-05-30 13:31:09.352 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586669349|money> 2025-05-30 13:31:09.352 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/pos/settleAccounts
+1748586669349|money> 2025-05-30 13:31:09.365 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586669401|money> 2025-05-30 13:31:09.422 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586669401|money> 2025-05-30 13:31:09.422 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748586669401|money> 2025-05-30 13:31:09.428 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586675330|money> 2025-05-30 13:31:15.332 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586675330|money> 2025-05-30 13:31:15.332 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748586675330|money> 2025-05-30 13:31:15.350 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586678187|money> 2025-05-30 13:31:18.187 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586678187|money> 2025-05-30 13:31:18.187 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586678187|money> 2025-05-30 13:31:18.203 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586678230|money> 2025-05-30 13:31:18.233 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586678230|money> 2025-05-30 13:31:18.233 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586678230|money> 2025-05-30 13:31:18.238 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586678249|money> 2025-05-30 13:31:18.245 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586678249|money> 2025-05-30 13:31:18.245 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586678249|money> 2025-05-30 13:31:18.258 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586716130|money> 2025-05-30 13:31:56.132 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586716130|money> 2025-05-30 13:31:56.132 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586716130|money> 2025-05-30 13:31:56.157 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586716211|money> 2025-05-30 13:31:56.214 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586716211|money> 2025-05-30 13:31:56.214 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586716211|money> 2025-05-30 13:31:56.223 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586716228|money> 2025-05-30 13:31:56.228 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586716228|money> 2025-05-30 13:31:56.228 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order
+1748586716228|money> 2025-05-30 13:31:56.236 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586716253|money> 2025-05-30 13:31:56.264 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586716253|money> 2025-05-30 13:31:56.264 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/count
+1748586716253|money> 2025-05-30 13:31:56.274 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586738880|money> 2025-05-30 13:32:18.881 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586738880|money> 2025-05-30 13:32:18.881 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586738880|money> 2025-05-30 13:32:18.891 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586738911|money> 2025-05-30 13:32:18.917 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586738911|money> 2025-05-30 13:32:18.917 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748586738911|money> 2025-05-30 13:32:18.926 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586747036|money> 2025-05-30 13:32:27.036 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586747036|money> 2025-05-30 13:32:27.036 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586747036|money> 2025-05-30 13:32:27.052 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586747092|money> 2025-05-30 13:32:27.097 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586747092|money> 2025-05-30 13:32:27.097 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586747092|money> 2025-05-30 13:32:27.109 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586747117|money> 2025-05-30 13:32:27.116 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586747117|money> 2025-05-30 13:32:27.116 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order
+1748586747117|money> 2025-05-30 13:32:27.130 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586747148|money> 2025-05-30 13:32:27.158 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586747148|money> 2025-05-30 13:32:27.159 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/count
+1748586747148|money> 2025-05-30 13:32:27.168 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586750379|money> 2025-05-30 13:32:30.380 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586750379|money> 2025-05-30 13:32:30.380 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586750379|money> 2025-05-30 13:32:30.399 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586750435|money> 2025-05-30 13:32:30.439 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586750435|money> 2025-05-30 13:32:30.440 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586750435|money> 2025-05-30 13:32:30.448 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586750459|money> 2025-05-30 13:32:30.461 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586750459|money> 2025-05-30 13:32:30.461 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748586750459|money> 2025-05-30 13:32:30.463 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586751442|money> 2025-05-30 13:32:31.444 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586751442|money> 2025-05-30 13:32:31.444 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748586751442|money> 2025-05-30 13:32:31.454 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586751489|money> 2025-05-30 13:32:31.492 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586751489|money> 2025-05-30 13:32:31.492 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586751489|money> 2025-05-30 13:32:31.492 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748586751489|money> 2025-05-30 13:32:31.492 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748586751489|money> 2025-05-30 13:32:31.501 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586751489|money> 2025-05-30 13:32:31.501 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586751507|money> 2025-05-30 13:32:31.506 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586751507|money> 2025-05-30 13:32:31.506 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748586751507|money> 2025-05-30 13:32:31.521 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586751534|money> 2025-05-30 13:32:31.524 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586751534|money> 2025-05-30 13:32:31.524 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748586751534|money> 2025-05-30 13:32:31.545 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586751554|money> 2025-05-30 13:32:31.552 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586751554|money> 2025-05-30 13:32:31.552 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586751554|money> 2025-05-30 13:32:31.566 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586819182|money> 2025-05-30 13:33:39.191 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586819182|money> 2025-05-30 13:33:39.192 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/gms/goods
+1748586819182|money> 2025-05-30 13:33:39.206 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586819230|money> 2025-05-30 13:33:39.227 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586819230|money> 2025-05-30 13:33:39.227 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586819230|money> 2025-05-30 13:33:39.241 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586931558|money> 2025-05-30 13:35:31.567 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586931558|money> 2025-05-30 13:35:31.567 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/gms/goods
+1748586931558|money> 2025-05-30 13:35:31.578 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586931597|money> 2025-05-30 13:35:31.593 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586931597|money> 2025-05-30 13:35:31.593 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586931597|money> 2025-05-30 13:35:31.593 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586996304|money> 2025-05-30 13:36:36.313 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586996304|money> 2025-05-30 13:36:36.313 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/gms/goods
+1748586996304|money> 2025-05-30 13:36:36.331 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748586996371|money> 2025-05-30 13:36:36.370 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748586996371|money> 2025-05-30 13:36:36.370 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748586996371|money> 2025-05-30 13:36:36.381 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587008250|money> 2025-05-30 13:36:48.250 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587008250|money> 2025-05-30 13:36:48.250 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748587008250|money> 2025-05-30 13:36:48.266 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587008290|money> 2025-05-30 13:36:48.294 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587008290|money> 2025-05-30 13:36:48.294 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748587008290|money> 2025-05-30 13:36:48.300 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587008307|money> 2025-05-30 13:36:48.300 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587008307|money> 2025-05-30 13:36:48.300 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748587008307|money> 2025-05-30 13:36:48.314 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587057184|money> 2025-05-30 13:37:37.186 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587057184|money> 2025-05-30 13:37:37.186 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748587057184|money> 2025-05-30 13:37:37.203 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587057240|money> 2025-05-30 13:37:37.245 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587057240|money> 2025-05-30 13:37:37.245 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748587057240|money> 2025-05-30 13:37:37.245 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587057240|money> 2025-05-30 13:37:37.245 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748587057240|money> 2025-05-30 13:37:37.250 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587057240|money> 2025-05-30 13:37:37.250 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587057256|money> 2025-05-30 13:37:37.250 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587057256|money> 2025-05-30 13:37:37.250 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748587057256|money> 2025-05-30 13:37:37.264 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587057268|money> 2025-05-30 13:37:37.265 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587057268|money> 2025-05-30 13:37:37.265 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748587057268|money> 2025-05-30 13:37:37.278 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587057284|money> 2025-05-30 13:37:37.283 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587057284|money> 2025-05-30 13:37:37.283 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748587057284|money> 2025-05-30 13:37:37.288 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587062577|money> 2025-05-30 13:37:42.578 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587062577|money> 2025-05-30 13:37:42.578 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748587062577|money> 2025-05-30 13:37:42.591 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587062614|money> 2025-05-30 13:37:42.618 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587062614|money> 2025-05-30 13:37:42.618 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748587062614|money> 2025-05-30 13:37:42.630 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748587062638|money> 2025-05-30 13:37:42.640 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748587062638|money> 2025-05-30 13:37:42.640 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748587062638|money> 2025-05-30 13:37:42.652 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607862231|money> 2025-05-30 19:24:22.236 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607862231|money> 2025-05-30 19:24:22.237 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748607862231|money> 2025-05-30 19:24:22.250 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607862264|money> 2025-05-30 19:24:22.268 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607862264|money> 2025-05-30 19:24:22.268 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748607862264|money> 2025-05-30 19:24:22.279 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607862352|money> 2025-05-30 19:24:22.360 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607862352|money> 2025-05-30 19:24:22.360 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748607862352|money> 2025-05-30 19:24:22.371 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607862380|money> 2025-05-30 19:24:22.378 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607862380|money> 2025-05-30 19:24:22.378 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748607862380|money> 2025-05-30 19:24:22.392 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607868326|money> 2025-05-30 19:24:28.329 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607868326|money> 2025-05-30 19:24:28.329 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748607868326|money> 2025-05-30 19:24:28.337 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607868364|money> 2025-05-30 19:24:28.368 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607868364|money> 2025-05-30 19:24:28.368 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748607868364|money> 2025-05-30 19:24:28.379 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607873053|money> 2025-05-30 19:24:33.055 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607873053|money> 2025-05-30 19:24:33.055 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748607873053|money> 2025-05-30 19:24:33.061 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607873084|money> 2025-05-30 19:24:33.088 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607873084|money> 2025-05-30 19:24:33.088 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748607873084|money> 2025-05-30 19:24:33.100 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607873109|money> 2025-05-30 19:24:33.109 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607873109|money> 2025-05-30 19:24:33.109 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748607873109|money> 2025-05-30 19:24:33.121 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607874874|money> 2025-05-30 19:24:34.875 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607874874|money> 2025-05-30 19:24:34.875 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748607874874|money> 2025-05-30 19:24:34.884 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607874934|money> 2025-05-30 19:24:34.939 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607874934|money> 2025-05-30 19:24:34.939 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748607874934|money> 2025-05-30 19:24:34.947 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748607874954|money> 2025-05-30 19:24:34.957 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748607874954|money> 2025-05-30 19:24:34.957 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748607874954|money> 2025-05-30 19:24:34.967 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608022310|money> 2025-05-30 19:27:02.318 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608022310|money> 2025-05-30 19:27:02.318 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748608022310|money> 2025-05-30 19:27:02.331 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608022342|money> 2025-05-30 19:27:02.345 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608022342|money> 2025-05-30 19:27:02.345 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748608022342|money> 2025-05-30 19:27:02.345 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608022359|money> 2025-05-30 19:27:02.361 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608022359|money> 2025-05-30 19:27:02.361 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748608022359|money> 2025-05-30 19:27:02.378 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608027797|money> 2025-05-30 19:27:07.801 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608027797|money> 2025-05-30 19:27:07.801 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748608027797|money> 2025-05-30 19:27:07.805 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608027825|money> 2025-05-30 19:27:07.829 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608027825|money> 2025-05-30 19:27:07.829 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748608027825|money> 2025-05-30 19:27:07.849 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608027857|money> 2025-05-30 19:27:07.857 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608027857|money> 2025-05-30 19:27:07.857 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748608027857|money> 2025-05-30 19:27:07.878 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608046107|money> 2025-05-30 19:27:26.117 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608046107|money> 2025-05-30 19:27:26.117 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/ums/member
+1748608046107|money> 2025-05-30 19:27:26.122 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608048483|money> 2025-05-30 19:27:28.488 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608048483|money> 2025-05-30 19:27:28.488 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748608048483|money> 2025-05-30 19:27:28.506 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608048523|money> 2025-05-30 19:27:28.520 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608048523|money> 2025-05-30 19:27:28.527 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748608048523|money> 2025-05-30 19:27:28.541 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608048556|money> 2025-05-30 19:27:28.555 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608048556|money> 2025-05-30 19:27:28.555 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748608048556|money> 2025-05-30 19:27:28.569 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608069719|money> 2025-05-30 19:27:49.726 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608069719|money> 2025-05-30 19:27:49.726 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/ums/member
+1748608069719|money> 2025-05-30 19:27:49.738 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608069766|money> 2025-05-30 19:27:49.760 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608069766|money> 2025-05-30 19:27:49.760 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748608069766|money> 2025-05-30 19:27:49.773 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608080050|money> 2025-05-30 19:28:00.051 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608080050|money> 2025-05-30 19:28:00.051 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748608080050|money> 2025-05-30 19:28:00.064 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608080118|money> 2025-05-30 19:28:00.124 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608080118|money> 2025-05-30 19:28:00.124 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608080118|money> 2025-05-30 19:28:00.124 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748608080118|money> 2025-05-30 19:28:00.124 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748608080118|money> 2025-05-30 19:28:00.133 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608080118|money> 2025-05-30 19:28:00.133 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608080143|money> 2025-05-30 19:28:00.144 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608080143|money> 2025-05-30 19:28:00.144 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748608080143|money> 2025-05-30 19:28:00.157 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608080164|money> 2025-05-30 19:28:00.167 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608080164|money> 2025-05-30 19:28:00.167 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748608080164|money> 2025-05-30 19:28:00.175 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608080185|money> 2025-05-30 19:28:00.184 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608080185|money> 2025-05-30 19:28:00.184 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748608080185|money> 2025-05-30 19:28:00.196 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608095887|money> 2025-05-30 19:28:15.896 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608095887|money> 2025-05-30 19:28:15.896 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 PUT /money-pos/gms/goods
+1748608095887|money> 2025-05-30 19:28:15.922 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608095950|money> 2025-05-30 19:28:15.950 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608095950|money> 2025-05-30 19:28:15.950 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748608095950|money> 2025-05-30 19:28:15.971 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608163052|money> 2025-05-30 19:29:23.061 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608163052|money> 2025-05-30 19:29:23.061 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/gms/goods
+1748608163052|money> 2025-05-30 19:29:23.073 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608185491|money> 2025-05-30 19:29:45.502 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608185491|money> 2025-05-30 19:29:45.502 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/gms/goods
+1748608185491|money> 2025-05-30 19:29:45.514 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608185545|money> 2025-05-30 19:29:45.542 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608185545|money> 2025-05-30 19:29:45.542 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748608185545|money> 2025-05-30 19:29:45.558 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608186886|money> 2025-05-30 19:29:46.886 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608186886|money> 2025-05-30 19:29:46.886 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748608186886|money> 2025-05-30 19:29:46.913 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608186944|money> 2025-05-30 19:29:46.948 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608186944|money> 2025-05-30 19:29:46.948 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748608186944|money> 2025-05-30 19:29:46.954 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608186971|money> 2025-05-30 19:29:46.969 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608186971|money> 2025-05-30 19:29:46.969 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748608186971|money> 2025-05-30 19:29:46.975 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608220023|money> 2025-05-30 19:30:20.025 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608220023|money> 2025-05-30 19:30:20.025 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 POST /money-pos/pos/settleAccounts
+1748608220023|money> 2025-05-30 19:30:20.040 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608220079|money> 2025-05-30 19:30:20.106 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608220079|money> 2025-05-30 19:30:20.106 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748608220079|money> 2025-05-30 19:30:20.109 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608228580|money> 2025-05-30 19:30:28.582 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608228580|money> 2025-05-30 19:30:28.582 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748608228580|money> 2025-05-30 19:30:28.590 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608231127|money> 2025-05-30 19:30:31.129 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608231127|money> 2025-05-30 19:30:31.129 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748608231127|money> 2025-05-30 19:30:31.149 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608231187|money> 2025-05-30 19:30:31.191 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608231187|money> 2025-05-30 19:30:31.191 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748608231187|money> 2025-05-30 19:30:31.196 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748608231212|money> 2025-05-30 19:30:31.204 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748608231212|money> 2025-05-30 19:30:31.204 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748608231212|money> 2025-05-30 19:30:31.218 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620443284|money> 2025-05-30 22:54:03.288 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620443284|money> 2025-05-30 22:54:03.289 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/router
+1748620443284|money> 2025-05-30 22:54:03.308 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620443321|money> 2025-05-30 22:54:03.323 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620443321|money> 2025-05-30 22:54:03.324 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620443321|money> 2025-05-30 22:54:03.332 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620443412|money> 2025-05-30 22:54:03.418 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620443412|money> 2025-05-30 22:54:03.418 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748620443412|money> 2025-05-30 22:54:03.428 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620443438|money> 2025-05-30 22:54:03.436 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620443438|money> 2025-05-30 22:54:03.436 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748620443438|money> 2025-05-30 22:54:03.449 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620459707|money> 2025-05-30 22:54:19.714 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620459707|money> 2025-05-30 22:54:19.714 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748620459707|money> 2025-05-30 22:54:19.726 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620459740|money> 2025-05-30 22:54:19.742 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620459740|money> 2025-05-30 22:54:19.742 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748620459740|money> 2025-05-30 22:54:19.753 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620459767|money> 2025-05-30 22:54:19.767 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620459767|money> 2025-05-30 22:54:19.767 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748620459767|money> 2025-05-30 22:54:19.781 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620468986|money> 2025-05-30 22:54:28.991 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620468986|money> 2025-05-30 22:54:28.991 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748620468986|money> 2025-05-30 22:54:29.021 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620469040|money> 2025-05-30 22:54:29.042 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620469040|money> 2025-05-30 22:54:29.042 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748620469040|money> 2025-05-30 22:54:29.063 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620469075|money> 2025-05-30 22:54:29.077 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620469075|money> 2025-05-30 22:54:29.077 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748620469075|money> 2025-05-30 22:54:29.087 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620514545|money> 2025-05-30 22:55:14.547 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620514545|money> 2025-05-30 22:55:14.550 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620514545|money> 2025-05-30 22:55:14.571 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620514635|money> 2025-05-30 22:55:14.639 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620514635|money> 2025-05-30 22:55:14.639 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620514635|money> 2025-05-30 22:55:14.639 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748620514635|money> 2025-05-30 22:55:14.639 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748620514635|money> 2025-05-30 22:55:14.643 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620514635|money> 2025-05-30 22:55:14.643 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620514657|money> 2025-05-30 22:55:14.656 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620514657|money> 2025-05-30 22:55:14.656 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748620514657|money> 2025-05-30 22:55:14.669 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620514674|money> 2025-05-30 22:55:14.676 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620514674|money> 2025-05-30 22:55:14.676 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748620514674|money> 2025-05-30 22:55:14.682 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620514697|money> 2025-05-30 22:55:14.698 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620514697|money> 2025-05-30 22:55:14.698 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748620514697|money> 2025-05-30 22:55:14.702 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620515584|money> 2025-05-30 22:55:15.586 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620515584|money> 2025-05-30 22:55:15.586 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620515584|money> 2025-05-30 22:55:15.599 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620515632|money> 2025-05-30 22:55:15.634 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620515632|money> 2025-05-30 22:55:15.634 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748620515632|money> 2025-05-30 22:55:15.641 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620515654|money> 2025-05-30 22:55:15.654 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620515654|money> 2025-05-30 22:55:15.654 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748620515654|money> 2025-05-30 22:55:15.654 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620684123|money> 2025-05-30 22:58:04.127 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620684123|money> 2025-05-30 22:58:04.128 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748620684123|money> 2025-05-30 22:58:04.136 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620684145|money> 2025-05-30 22:58:04.146 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620684145|money> 2025-05-30 22:58:04.146 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748620684145|money> 2025-05-30 22:58:04.153 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620684158|money> 2025-05-30 22:58:04.157 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620684158|money> 2025-05-30 22:58:04.157 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748620684158|money> 2025-05-30 22:58:04.170 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620734293|money> 2025-05-30 22:58:54.295 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620734293|money> 2025-05-30 22:58:54.295 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620734293|money> 2025-05-30 22:58:54.308 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620734402|money> 2025-05-30 22:58:54.408 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620734402|money> 2025-05-30 22:58:54.408 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/roles/all
+1748620734402|money> 2025-05-30 22:58:54.419 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620734428|money> 2025-05-30 22:58:54.429 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620734428|money> 2025-05-30 22:58:54.429 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/users
+1748620734428|money> 2025-05-30 22:58:54.440 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620736039|money> 2025-05-30 22:58:56.037 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620736039|money> 2025-05-30 22:58:56.037 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620736039|money> 2025-05-30 22:58:56.054 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620736111|money> 2025-05-30 22:58:56.117 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620736111|money> 2025-05-30 22:58:56.117 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/permissions
+1748620736111|money> 2025-05-30 22:58:56.123 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620736225|money> 2025-05-30 22:58:56.230 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620736225|money> 2025-05-30 22:58:56.230 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/roles
+1748620736225|money> 2025-05-30 22:58:56.235 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620737038|money> 2025-05-30 22:58:57.039 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620737038|money> 2025-05-30 22:58:57.039 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620737038|money> 2025-05-30 22:58:57.060 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620737165|money> 2025-05-30 22:58:57.170 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620737165|money> 2025-05-30 22:58:57.170 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748620737165|money> 2025-05-30 22:58:57.173 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620737181|money> 2025-05-30 22:58:57.178 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620737181|money> 2025-05-30 22:58:57.178 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/permissions
+1748620737181|money> 2025-05-30 22:58:57.186 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620739688|money> 2025-05-30 22:58:59.691 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620739688|money> 2025-05-30 22:58:59.691 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620739688|money> 2025-05-30 22:58:59.705 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620739762|money> 2025-05-30 22:58:59.771 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620739762|money> 2025-05-30 22:58:59.771 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict
+1748620739762|money> 2025-05-30 22:58:59.779 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620748169|money> 2025-05-30 22:59:08.165 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620748169|money> 2025-05-30 22:59:08.165 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620748169|money> 2025-05-30 22:59:08.183 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620748208|money> 2025-05-30 22:59:08.209 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620748208|money> 2025-05-30 22:59:08.209 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/roles/all
+1748620748208|money> 2025-05-30 22:59:08.217 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620748221|money> 2025-05-30 22:59:08.222 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620748221|money> 2025-05-30 22:59:08.222 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/users
+1748620748221|money> 2025-05-30 22:59:08.228 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620771105|money> 2025-05-30 22:59:31.106 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620771105|money> 2025-05-30 22:59:31.106 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620771105|money> 2025-05-30 22:59:31.112 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620771132|money> 2025-05-30 22:59:31.133 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620771132|money> 2025-05-30 22:59:31.133 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748620771132|money> 2025-05-30 22:59:31.139 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620771145|money> 2025-05-30 22:59:31.141 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620771145|money> 2025-05-30 22:59:31.141 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/ums/member
+1748620771145|money> 2025-05-30 22:59:31.151 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620845755|money> 2025-05-30 23:00:45.761 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620845755|money> 2025-05-30 23:00:45.761 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748620845755|money> 2025-05-30 23:00:45.769 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620845779|money> 2025-05-30 23:00:45.780 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620845779|money> 2025-05-30 23:00:45.780 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748620845779|money> 2025-05-30 23:00:45.791 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620845798|money> 2025-05-30 23:00:45.798 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620845798|money> 2025-05-30 23:00:45.798 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748620845798|money> 2025-05-30 23:00:45.807 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620864325|money> 2025-05-30 23:01:04.328 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620864325|money> 2025-05-30 23:01:04.328 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/provinces
+1748620864325|money> 2025-05-30 23:01:04.331 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620864344|money> 2025-05-30 23:01:04.345 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620864344|money> 2025-05-30 23:01:04.345 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/cities
+1748620864344|money> 2025-05-30 23:01:04.352 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620864357|money> 2025-05-30 23:01:04.359 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620864357|money> 2025-05-30 23:01:04.359 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/districts
+1748620864357|money> 2025-05-30 23:01:04.359 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620894709|money> 2025-05-30 23:01:34.710 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620894709|money> 2025-05-30 23:01:34.710 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620894709|money> 2025-05-30 23:01:34.723 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620894751|money> 2025-05-30 23:01:34.753 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620894751|money> 2025-05-30 23:01:34.754 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748620894751|money> 2025-05-30 23:01:34.758 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620894780|money> 2025-05-30 23:01:34.774 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620894780|money> 2025-05-30 23:01:34.774 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/permissions
+1748620894780|money> 2025-05-30 23:01:34.791 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620917066|money> 2025-05-30 23:01:57.063 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620917066|money> 2025-05-30 23:01:57.063 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748620917066|money> 2025-05-30 23:01:57.079 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748620917102|money> 2025-05-30 23:01:57.107 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748620917102|money> 2025-05-30 23:01:57.107 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748620917102|money> 2025-05-30 23:01:57.116 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621144059|money> 2025-05-30 23:05:44.061 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621144059|money> 2025-05-30 23:05:44.061 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748621144059|money> 2025-05-30 23:05:44.082 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621144152|money> 2025-05-30 23:05:44.159 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621144152|money> 2025-05-30 23:05:44.159 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748621144152|money> 2025-05-30 23:05:44.172 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621144182|money> 2025-05-30 23:05:44.172 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621144182|money> 2025-05-30 23:05:44.172 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order
+1748621144182|money> 2025-05-30 23:05:44.194 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621144224|money> 2025-05-30 23:05:44.236 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621144224|money> 2025-05-30 23:05:44.237 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/oms/order/count
+1748621144224|money> 2025-05-30 23:05:44.244 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621149375|money> 2025-05-30 23:05:49.375 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621149375|money> 2025-05-30 23:05:49.375 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748621149375|money> 2025-05-30 23:05:49.388 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621149408|money> 2025-05-30 23:05:49.411 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621149408|money> 2025-05-30 23:05:49.411 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/home/count
+1748621149408|money> 2025-05-30 23:05:49.421 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621150974|money> 2025-05-30 23:05:50.973 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621150974|money> 2025-05-30 23:05:50.973 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748621150974|money> 2025-05-30 23:05:50.993 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621151044|money> 2025-05-30 23:05:51.048 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621151044|money> 2025-05-30 23:05:51.048 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748621151044|money> 2025-05-30 23:05:51.054 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621151061|money> 2025-05-30 23:05:51.054 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621151061|money> 2025-05-30 23:05:51.054 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748621151061|money> 2025-05-30 23:05:51.069 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621153594|money> 2025-05-30 23:05:53.596 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621153594|money> 2025-05-30 23:05:53.596 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748621153594|money> 2025-05-30 23:05:53.609 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621153666|money> 2025-05-30 23:05:53.671 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621153666|money> 2025-05-30 23:05:53.671 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621153666|money> 2025-05-30 23:05:53.672 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/brand/select
+1748621153666|money> 2025-05-30 23:05:53.672 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/tree
+1748621153666|money> 2025-05-30 23:05:53.678 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621153666|money> 2025-05-30 23:05:53.678 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621153691|money> 2025-05-30 23:05:53.688 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621153691|money> 2025-05-30 23:05:53.688 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goodsCategory/select
+1748621153691|money> 2025-05-30 23:05:53.703 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621153712|money> 2025-05-30 23:05:53.703 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621153712|money> 2025-05-30 23:05:53.703 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/dict/detail
+1748621153712|money> 2025-05-30 23:05:53.719 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621153735|money> 2025-05-30 23:05:53.735 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621153735|money> 2025-05-30 23:05:53.735 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
+1748621153735|money> 2025-05-30 23:05:53.741 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621164948|money> 2025-05-30 23:06:04.943 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621164948|money> 2025-05-30 23:06:04.943 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/auth/own
+1748621164948|money> 2025-05-30 23:06:04.961 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621164991|money> 2025-05-30 23:06:04.996 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621164991|money> 2025-05-30 23:06:04.996 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/goods
+1748621164991|money> 2025-05-30 23:06:05.004 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1748621165010|money> 2025-05-30 23:06:05.011 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+1748621165010|money> 2025-05-30 23:06:05.011 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/pos/members
+1748621165010|money> 2025-05-30 23:06:05.016 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+|> 2025-05-30 23:15:17.590 INFO  --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource : MyHikariCP - Shutdown initiated...
+|> 2025-05-30 23:15:17.590 INFO  --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource : MyHikariCP - Shutdown completed.

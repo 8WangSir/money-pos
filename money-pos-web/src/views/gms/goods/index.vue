@@ -195,7 +195,7 @@ const rules = {
     ],
     purchasePrice: [
         {required: true, message: '请输入进价'},
-        {pattern: /^[1-9]\d*(\.\d+)?$/, message: '仅支持正数'}
+        {pattern: /^(0|[1-9]\d*)(\.\d+)?$/, message: '仅支持0和正数'}
     ],
     salePrice: [
         {required: true, message: '请输入售价'},
@@ -260,7 +260,10 @@ function handlePicSuccess(file) {
 
 function computeVipPrice() {
     // VIP 价格 = 售价 - 用券
-    moneyCrud.value.form.vipPrice = NP.minus(moneyCrud.value.form.salePrice, moneyCrud.value.form.coupon)
+    // moneyCrud.value.form.vipPrice = NP.minus(moneyCrud.value.form.salePrice, moneyCrud.value.form.coupon)
+
+    moneyCrud.value.form.vipPrice = NP.minus( moneyCrud.value.form.coupon)
+
 }
 
 // 编辑单元格

@@ -1,0 +1,371 @@
+1751002881042|> 2025-06-27 12:41:21.216 INFO  --- [http-nio-9101-exec-9] : =============================================
+1751002881042|> 2025-06-27 12:41:21.217 INFO  --- [http-nio-9101-exec-9] : > 127.0.0.1
+1751002881042|> 2025-06-27 12:41:21.217 INFO  --- [http-nio-9101-exec-9] : POST /money-pos/auth/login
+1751002881042|> 2025-06-27 12:41:21.217 INFO  --- [http-nio-9101-exec-9] : WebRequestContext(requestId=1751002881042, lang=zh-cn, timezone=GMT+08:00)
+1751002881042|> 2025-06-27 12:41:21.219 INFO  --- [http-nio-9101-exec-9] : body: {"username":"money","password":"123"}
+1751002881042|> 2025-06-27 12:41:21.999 INFO  --- [http-nio-9101-exec-9] : result: {"accessToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWUyZjAxYTY1YzExODFhODM3YTllOCIsImV4cCI6MTc1MzU5NDg4MX0.yb4Y3WfqLzTy15XoOxjusooZkvFDUPcoJ0mq8IpM400","tokenType":"Bearer","refreshToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWUyZjAxYTY1YzExODFhODM3YTllOSIsImV4cCI6MTc1MzU5NDg4MX0.lXxlbFD7yPe0AtdYwNsiat2dPkW9E_PiV-wlvCLnARM","ttl":2592000000,"refreshTtl":2592000000}
+1751002881042|> 2025-06-27 12:41:21.999 INFO  --- [http-nio-9101-exec-9] : spend time: 777ms
+1751002882010|money> 2025-06-27 12:41:22.064 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751002882010|money> 2025-06-27 12:41:22.064 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751002882010|money> 2025-06-27 12:41:22.064 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/auth/router
+1751002882010|money> 2025-06-27 12:41:22.064 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751002882010, lang=zh-cn, timezone=GMT+08:00)
+1751002882010|money> 2025-06-27 12:41:22.065 INFO  --- [http-nio-9101-exec-4] : body: -
+1751002882010|money> 2025-06-27 12:41:22.084 INFO  --- [http-nio-9101-exec-4] : spend time: 20ms
+1751002882092|money> 2025-06-27 12:41:22.108 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751002882092|money> 2025-06-27 12:41:22.108 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751002882092|money> 2025-06-27 12:41:22.108 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/auth/own
+1751002882092|money> 2025-06-27 12:41:22.108 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751002882092, lang=zh-cn, timezone=GMT+08:00)
+1751002882092|money> 2025-06-27 12:41:22.108 INFO  --- [http-nio-9101-exec-7] : body: -
+1751002882092|money> 2025-06-27 12:41:22.117 INFO  --- [http-nio-9101-exec-7] : spend time: 9ms
+1751002882230|money> 2025-06-27 12:41:22.247 INFO  --- [http-nio-9101-exec-6] : =============================================
+1751002882230|money> 2025-06-27 12:41:22.247 INFO  --- [http-nio-9101-exec-6] : > 127.0.0.1
+1751002882230|money> 2025-06-27 12:41:22.247 INFO  --- [http-nio-9101-exec-6] : GET /money-pos/home/count
+1751002882230|money> 2025-06-27 12:41:22.247 INFO  --- [http-nio-9101-exec-6] : WebRequestContext(requestId=1751002882230, lang=zh-cn, timezone=GMT+08:00)
+1751002882230|money> 2025-06-27 12:41:22.247 INFO  --- [http-nio-9101-exec-6] : body: -
+1751002882230|money> 2025-06-27 12:41:22.277 INFO  --- [http-nio-9101-exec-6] : spend time: 30ms
+1751002904047|> 2025-06-27 12:41:44.115 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751002904047|> 2025-06-27 12:41:44.115 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751002904047|> 2025-06-27 12:41:44.115 INFO  --- [http-nio-9101-exec-10] : POST /money-pos/auth/login
+1751002904047|> 2025-06-27 12:41:44.115 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751002904047, lang=zh-cn, timezone=GMT+08:00)
+1751002904047|> 2025-06-27 12:41:44.115 INFO  --- [http-nio-9101-exec-10] : body: {"username":"money","password":"123"}
+1751002904047|> 2025-06-27 12:41:44.172 INFO  --- [http-nio-9101-exec-10] : result: {"accessToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWUyZjE4YTY1YzExODFhODM3YTllYSIsImV4cCI6MTc1MzU5NDkwNH0.UKcDOscI7bkNBFbw4uECAr5N_8JFatONPYGRHU9HZd4","tokenType":"Bearer","refreshToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWUyZjE4YTY1YzExODFhODM3YTllYiIsImV4cCI6MTc1MzU5NDkwNH0.rCueUYdTs-DJDa-FUJMpX1LkHyAKvCMW0DMWZ9BVESs","ttl":2592000000,"refreshTtl":2592000000}
+1751002904047|> 2025-06-27 12:41:44.173 INFO  --- [http-nio-9101-exec-10] : spend time: 57ms
+1751002904177|money> 2025-06-27 12:41:44.244 INFO  --- [http-nio-9101-exec-9] : =============================================
+1751002904177|money> 2025-06-27 12:41:44.244 INFO  --- [http-nio-9101-exec-9] : > 127.0.0.1
+1751002904177|money> 2025-06-27 12:41:44.244 INFO  --- [http-nio-9101-exec-9] : GET /money-pos/auth/router
+1751002904177|money> 2025-06-27 12:41:44.244 INFO  --- [http-nio-9101-exec-9] : WebRequestContext(requestId=1751002904177, lang=zh-cn, timezone=GMT+08:00)
+1751002904177|money> 2025-06-27 12:41:44.244 INFO  --- [http-nio-9101-exec-9] : body: -
+1751002904177|money> 2025-06-27 12:41:44.251 INFO  --- [http-nio-9101-exec-9] : spend time: 7ms
+1751002904256|money> 2025-06-27 12:41:44.324 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751002904256|money> 2025-06-27 12:41:44.324 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751002904256|money> 2025-06-27 12:41:44.324 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/auth/own
+1751002904256|money> 2025-06-27 12:41:44.324 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751002904256, lang=zh-cn, timezone=GMT+08:00)
+1751002904256|money> 2025-06-27 12:41:44.324 INFO  --- [http-nio-9101-exec-4] : body: -
+1751002904256|money> 2025-06-27 12:41:44.330 INFO  --- [http-nio-9101-exec-4] : spend time: 6ms
+1751002904464|money> 2025-06-27 12:41:44.546 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751002904464|money> 2025-06-27 12:41:44.546 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751002904464|money> 2025-06-27 12:41:44.546 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/home/count
+1751002904464|money> 2025-06-27 12:41:44.546 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751002904464, lang=zh-cn, timezone=GMT+08:00)
+1751002904464|money> 2025-06-27 12:41:44.546 INFO  --- [http-nio-9101-exec-7] : body: -
+1751002904464|money> 2025-06-27 12:41:44.555 INFO  --- [http-nio-9101-exec-7] : spend time: 9ms
+1751002961897|money> 2025-06-27 12:42:41.920 INFO  --- [http-nio-9101-exec-6] : =============================================
+1751002961897|money> 2025-06-27 12:42:41.920 INFO  --- [http-nio-9101-exec-6] : > 127.0.0.1
+1751002961897|money> 2025-06-27 12:42:41.920 INFO  --- [http-nio-9101-exec-6] : GET /money-pos/auth/router
+1751002961897|money> 2025-06-27 12:42:41.920 INFO  --- [http-nio-9101-exec-6] : WebRequestContext(requestId=1751002961897, lang=zh-cn, timezone=GMT+08:00)
+1751002961897|money> 2025-06-27 12:42:41.920 INFO  --- [http-nio-9101-exec-6] : body: -
+1751002961897|money> 2025-06-27 12:42:41.925 INFO  --- [http-nio-9101-exec-6] : spend time: 5ms
+1751002961931|money> 2025-06-27 12:42:41.962 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751002961931|money> 2025-06-27 12:42:41.962 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751002961931|money> 2025-06-27 12:42:41.962 INFO  --- [http-nio-9101-exec-2] : GET /money-pos/auth/own
+1751002961931|money> 2025-06-27 12:42:41.962 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751002961931, lang=zh-cn, timezone=GMT+08:00)
+1751002961931|money> 2025-06-27 12:42:41.962 INFO  --- [http-nio-9101-exec-2] : body: -
+1751002961931|money> 2025-06-27 12:42:41.970 INFO  --- [http-nio-9101-exec-2] : spend time: 8ms
+1751002962056|money> 2025-06-27 12:42:42.089 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751002962056|money> 2025-06-27 12:42:42.089 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751002962056|money> 2025-06-27 12:42:42.089 INFO  --- [http-nio-9101-exec-10] : GET /money-pos/home/count
+1751002962056|money> 2025-06-27 12:42:42.089 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751002962056, lang=zh-cn, timezone=GMT+08:00)
+1751002962056|money> 2025-06-27 12:42:42.089 INFO  --- [http-nio-9101-exec-10] : body: -
+1751002962056|money> 2025-06-27 12:42:42.097 INFO  --- [http-nio-9101-exec-10] : spend time: 8ms
+1751002965055|money> 2025-06-27 12:42:45.071 INFO  --- [http-nio-9101-exec-9] : =============================================
+1751002965055|money> 2025-06-27 12:42:45.071 INFO  --- [http-nio-9101-exec-9] : > 127.0.0.1
+1751002965055|money> 2025-06-27 12:42:45.071 INFO  --- [http-nio-9101-exec-9] : GET /money-pos/auth/router
+1751002965055|money> 2025-06-27 12:42:45.071 INFO  --- [http-nio-9101-exec-9] : WebRequestContext(requestId=1751002965055, lang=zh-cn, timezone=GMT+08:00)
+1751002965055|money> 2025-06-27 12:42:45.071 INFO  --- [http-nio-9101-exec-9] : body: -
+1751002965055|money> 2025-06-27 12:42:45.076 INFO  --- [http-nio-9101-exec-9] : spend time: 5ms
+1751002965080|money> 2025-06-27 12:42:45.112 INFO  --- [http-nio-9101-exec-3] : =============================================
+1751002965080|money> 2025-06-27 12:42:45.112 INFO  --- [http-nio-9101-exec-3] : > 127.0.0.1
+1751002965080|money> 2025-06-27 12:42:45.112 INFO  --- [http-nio-9101-exec-3] : GET /money-pos/auth/own
+1751002965080|money> 2025-06-27 12:42:45.112 INFO  --- [http-nio-9101-exec-3] : WebRequestContext(requestId=1751002965080, lang=zh-cn, timezone=GMT+08:00)
+1751002965080|money> 2025-06-27 12:42:45.112 INFO  --- [http-nio-9101-exec-3] : body: -
+1751002965080|money> 2025-06-27 12:42:45.117 INFO  --- [http-nio-9101-exec-3] : spend time: 5ms
+1751002965198|money> 2025-06-27 12:42:45.229 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751002965198|money> 2025-06-27 12:42:45.229 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751002965198|money> 2025-06-27 12:42:45.229 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/home/count
+1751002965198|money> 2025-06-27 12:42:45.229 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751002965198, lang=zh-cn, timezone=GMT+08:00)
+1751002965198|money> 2025-06-27 12:42:45.229 INFO  --- [http-nio-9101-exec-4] : body: -
+1751002965198|money> 2025-06-27 12:42:45.238 INFO  --- [http-nio-9101-exec-4] : spend time: 9ms
+1751003010769|money> 2025-06-27 12:43:30.794 INFO  --- [http-nio-9101-exec-5] : =============================================
+1751003010769|money> 2025-06-27 12:43:30.794 INFO  --- [http-nio-9101-exec-5] : > 127.0.0.1
+1751003010769|money> 2025-06-27 12:43:30.794 INFO  --- [http-nio-9101-exec-5] : GET /money-pos/auth/router
+1751003010769|money> 2025-06-27 12:43:30.794 INFO  --- [http-nio-9101-exec-5] : WebRequestContext(requestId=1751003010769, lang=zh-cn, timezone=GMT+08:00)
+1751003010769|money> 2025-06-27 12:43:30.794 INFO  --- [http-nio-9101-exec-5] : body: -
+1751003010769|money> 2025-06-27 12:43:30.799 INFO  --- [http-nio-9101-exec-5] : spend time: 5ms
+1751003010812|money> 2025-06-27 12:43:30.834 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751003010812|money> 2025-06-27 12:43:30.834 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751003010812|money> 2025-06-27 12:43:30.834 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/auth/own
+1751003010812|money> 2025-06-27 12:43:30.834 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751003010812, lang=zh-cn, timezone=GMT+08:00)
+1751003010812|money> 2025-06-27 12:43:30.834 INFO  --- [http-nio-9101-exec-7] : body: -
+1751003010812|money> 2025-06-27 12:43:30.839 INFO  --- [http-nio-9101-exec-7] : spend time: 5ms
+1751003010922|money> 2025-06-27 12:43:30.950 INFO  --- [http-nio-9101-exec-8] : =============================================
+1751003010922|money> 2025-06-27 12:43:30.950 INFO  --- [http-nio-9101-exec-8] : > 127.0.0.1
+1751003010922|money> 2025-06-27 12:43:30.950 INFO  --- [http-nio-9101-exec-8] : GET /money-pos/home/count
+1751003010922|money> 2025-06-27 12:43:30.950 INFO  --- [http-nio-9101-exec-8] : WebRequestContext(requestId=1751003010922, lang=zh-cn, timezone=GMT+08:00)
+1751003010922|money> 2025-06-27 12:43:30.950 INFO  --- [http-nio-9101-exec-8] : body: -
+1751003010922|money> 2025-06-27 12:43:30.957 INFO  --- [http-nio-9101-exec-8] : spend time: 7ms
+1751003027145|money> 2025-06-27 12:43:47.172 INFO  --- [http-nio-9101-exec-6] : =============================================
+1751003027145|money> 2025-06-27 12:43:47.172 INFO  --- [http-nio-9101-exec-6] : > 127.0.0.1
+1751003027145|money> 2025-06-27 12:43:47.172 INFO  --- [http-nio-9101-exec-6] : GET /money-pos/auth/router
+1751003027145|money> 2025-06-27 12:43:47.172 INFO  --- [http-nio-9101-exec-6] : WebRequestContext(requestId=1751003027145, lang=zh-cn, timezone=GMT+08:00)
+1751003027145|money> 2025-06-27 12:43:47.172 INFO  --- [http-nio-9101-exec-6] : body: -
+1751003027145|money> 2025-06-27 12:43:47.176 INFO  --- [http-nio-9101-exec-6] : spend time: 5ms
+1751003027181|money> 2025-06-27 12:43:47.210 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751003027181|money> 2025-06-27 12:43:47.210 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751003027181|money> 2025-06-27 12:43:47.210 INFO  --- [http-nio-9101-exec-2] : GET /money-pos/auth/own
+1751003027181|money> 2025-06-27 12:43:47.210 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751003027181, lang=zh-cn, timezone=GMT+08:00)
+1751003027181|money> 2025-06-27 12:43:47.210 INFO  --- [http-nio-9101-exec-2] : body: -
+1751003027181|money> 2025-06-27 12:43:47.215 INFO  --- [http-nio-9101-exec-2] : spend time: 5ms
+1751003027300|money> 2025-06-27 12:43:47.327 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751003027300|money> 2025-06-27 12:43:47.327 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751003027300|money> 2025-06-27 12:43:47.327 INFO  --- [http-nio-9101-exec-10] : GET /money-pos/home/count
+1751003027300|money> 2025-06-27 12:43:47.327 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751003027300, lang=zh-cn, timezone=GMT+08:00)
+1751003027300|money> 2025-06-27 12:43:47.327 INFO  --- [http-nio-9101-exec-10] : body: -
+1751003027300|money> 2025-06-27 12:43:47.336 INFO  --- [http-nio-9101-exec-10] : spend time: 9ms
+1751003029801|money> 2025-06-27 12:43:49.813 INFO  --- [http-nio-9101-exec-1] : =============================================
+1751003029801|money> 2025-06-27 12:43:49.813 INFO  --- [http-nio-9101-exec-1] : > 127.0.0.1
+1751003029801|money> 2025-06-27 12:43:49.813 INFO  --- [http-nio-9101-exec-1] : GET /money-pos/auth/own
+1751003029801|money> 2025-06-27 12:43:49.813 INFO  --- [http-nio-9101-exec-1] : WebRequestContext(requestId=1751003029801, lang=zh-cn, timezone=GMT+08:00)
+1751003029801|money> 2025-06-27 12:43:49.813 INFO  --- [http-nio-9101-exec-1] : body: -
+1751003029801|money> 2025-06-27 12:43:49.818 INFO  --- [http-nio-9101-exec-1] : spend time: 5ms
+1751003030099|money> 2025-06-27 12:43:50.152 INFO  --- [http-nio-9101-exec-3] : =============================================
+1751003030099|money> 2025-06-27 12:43:50.152 INFO  --- [http-nio-9101-exec-3] : > 127.0.0.1
+1751003030099|money> 2025-06-27 12:43:50.152 INFO  --- [http-nio-9101-exec-3] : GET /money-pos/roles/all
+1751003030099|money> 2025-06-27 12:43:50.152 INFO  --- [http-nio-9101-exec-3] : WebRequestContext(requestId=1751003030099, lang=zh-cn, timezone=GMT+08:00)
+1751003030099|money> 2025-06-27 12:43:50.152 INFO  --- [http-nio-9101-exec-3] : body: -
+1751003030099|money> 2025-06-27 12:43:50.198 INFO  --- [http-nio-9101-exec-3] : spend time: 46ms
+1751003030202|money> 2025-06-27 12:43:50.281 INFO  --- [http-nio-9101-exec-5] : =============================================
+1751003030202|money> 2025-06-27 12:43:50.281 INFO  --- [http-nio-9101-exec-5] : > 127.0.0.1
+1751003030202|money> 2025-06-27 12:43:50.281 INFO  --- [http-nio-9101-exec-5] : GET /money-pos/users?page=1&size=10
+1751003030202|money> 2025-06-27 12:43:50.281 INFO  --- [http-nio-9101-exec-5] : WebRequestContext(requestId=1751003030202, lang=zh-cn, timezone=GMT+08:00)
+1751003030202|money> 2025-06-27 12:43:50.281 INFO  --- [http-nio-9101-exec-5] : body: -
+1751003030202|money> 2025-06-27 12:43:50.303 INFO  --- [http-nio-9101-exec-5] : spend time: 22ms
+1751003031081|money> 2025-06-27 12:43:51.105 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751003031081|money> 2025-06-27 12:43:51.105 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751003031081|money> 2025-06-27 12:43:51.105 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/auth/own
+1751003031081|money> 2025-06-27 12:43:51.105 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751003031081, lang=zh-cn, timezone=GMT+08:00)
+1751003031081|money> 2025-06-27 12:43:51.105 INFO  --- [http-nio-9101-exec-7] : body: -
+1751003031081|money> 2025-06-27 12:43:51.110 INFO  --- [http-nio-9101-exec-7] : spend time: 5ms
+1751003031266|money> 2025-06-27 12:43:51.334 INFO  --- [http-nio-9101-exec-6] : =============================================
+1751003031266|money> 2025-06-27 12:43:51.334 INFO  --- [http-nio-9101-exec-6] : > 127.0.0.1
+1751003031266|money> 2025-06-27 12:43:51.334 INFO  --- [http-nio-9101-exec-6] : GET /money-pos/dict/detail?dict=permissionType
+1751003031266|money> 2025-06-27 12:43:51.334 INFO  --- [http-nio-9101-exec-6] : WebRequestContext(requestId=1751003031266, lang=zh-cn, timezone=GMT+08:00)
+1751003031266|money> 2025-06-27 12:43:51.334 INFO  --- [http-nio-9101-exec-6] : body: -
+1751003031266|money> 2025-06-27 12:43:51.342 INFO  --- [http-nio-9101-exec-6] : spend time: 8ms
+1751003031348|money> 2025-06-27 12:43:51.406 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751003031348|money> 2025-06-27 12:43:51.406 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751003031348|money> 2025-06-27 12:43:51.406 INFO  --- [http-nio-9101-exec-10] : GET /money-pos/permissions
+1751003031348|money> 2025-06-27 12:43:51.406 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751003031348, lang=zh-cn, timezone=GMT+08:00)
+1751003031348|money> 2025-06-27 12:43:51.406 INFO  --- [http-nio-9101-exec-10] : body: -
+1751003031348|money> 2025-06-27 12:43:51.470 INFO  --- [http-nio-9101-exec-10] : spend time: 64ms
+1751003032821|money> 2025-06-27 12:43:52.856 INFO  --- [http-nio-9101-exec-1] : =============================================
+1751003032821|money> 2025-06-27 12:43:52.856 INFO  --- [http-nio-9101-exec-1] : > 127.0.0.1
+1751003032821|money> 2025-06-27 12:43:52.856 INFO  --- [http-nio-9101-exec-1] : GET /money-pos/auth/own
+1751003032821|money> 2025-06-27 12:43:52.856 INFO  --- [http-nio-9101-exec-1] : WebRequestContext(requestId=1751003032821, lang=zh-cn, timezone=GMT+08:00)
+1751003032821|money> 2025-06-27 12:43:52.856 INFO  --- [http-nio-9101-exec-1] : body: -
+1751003032821|money> 2025-06-27 12:43:52.860 INFO  --- [http-nio-9101-exec-1] : spend time: 4ms
+1751003032961|money> 2025-06-27 12:43:53.027 INFO  --- [http-nio-9101-exec-3] : =============================================
+1751003032961|money> 2025-06-27 12:43:53.027 INFO  --- [http-nio-9101-exec-3] : > 127.0.0.1
+1751003032961|money> 2025-06-27 12:43:53.027 INFO  --- [http-nio-9101-exec-3] : GET /money-pos/dict?page=1&size=10
+1751003032961|money> 2025-06-27 12:43:53.027 INFO  --- [http-nio-9101-exec-3] : WebRequestContext(requestId=1751003032961, lang=zh-cn, timezone=GMT+08:00)
+1751003032961|money> 2025-06-27 12:43:53.027 INFO  --- [http-nio-9101-exec-3] : body: -
+1751003032961|money> 2025-06-27 12:43:53.037 INFO  --- [http-nio-9101-exec-3] : spend time: 10ms
+1751003033462|money> 2025-06-27 12:43:53.478 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751003033462|money> 2025-06-27 12:43:53.479 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751003033462|money> 2025-06-27 12:43:53.479 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/auth/own
+1751003033462|money> 2025-06-27 12:43:53.479 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751003033462, lang=zh-cn, timezone=GMT+08:00)
+1751003033462|money> 2025-06-27 12:43:53.479 INFO  --- [http-nio-9101-exec-4] : body: -
+1751003033462|money> 2025-06-27 12:43:53.482 INFO  --- [http-nio-9101-exec-4] : spend time: 4ms
+1751003033598|money> 2025-06-27 12:43:53.638 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751003033598|money> 2025-06-27 12:43:53.638 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751003033598|money> 2025-06-27 12:43:53.638 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/tenants
+1751003033598|money> 2025-06-27 12:43:53.638 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751003033598, lang=zh-cn, timezone=GMT+08:00)
+1751003033598|money> 2025-06-27 12:43:53.638 INFO  --- [http-nio-9101-exec-7] : body: -
+1751003033598|money> 2025-06-27 12:43:53.648 INFO  --- [http-nio-9101-exec-7] : spend time: 10ms
+1751003641066|money> 2025-06-27 12:54:01.079 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751003641066|money> 2025-06-27 12:54:01.079 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751003641066|money> 2025-06-27 12:54:01.079 INFO  --- [http-nio-9101-exec-2] : POST /money-pos/auth/login
+1751003641066|money> 2025-06-27 12:54:01.079 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751003641066, lang=zh-cn, timezone=GMT+08:00)
+1751003641066|money> 2025-06-27 12:54:01.079 INFO  --- [http-nio-9101-exec-2] : body: {"username":"money","password":"123"}
+1751003641066|money> 2025-06-27 12:54:01.143 INFO  --- [http-nio-9101-exec-2] : result: {"accessToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWUzMWY5YTY1YzExODFhODM3YTllYyIsImV4cCI6MTc1MzU5NTY0MX0.L1vCyHulgNiNqRSbAEpvKS9KPT02fw1eREDY5iRwbCc","tokenType":"Bearer","refreshToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWUzMWY5YTY1YzExODFhODM3YTllZCIsImV4cCI6MTc1MzU5NTY0MX0.11vRsZQYNLdx4ta7VrW6paIDBp8sDO0xeYdqVMQ6fck","ttl":2592000000,"refreshTtl":2592000000}
+1751003641066|money> 2025-06-27 12:54:01.143 INFO  --- [http-nio-9101-exec-2] : spend time: 64ms
+1751003641148|money> 2025-06-27 12:54:01.162 INFO  --- [http-nio-9101-exec-1] : =============================================
+1751003641148|money> 2025-06-27 12:54:01.162 INFO  --- [http-nio-9101-exec-1] : > 127.0.0.1
+1751003641148|money> 2025-06-27 12:54:01.162 INFO  --- [http-nio-9101-exec-1] : GET /money-pos/auth/router
+1751003641148|money> 2025-06-27 12:54:01.162 INFO  --- [http-nio-9101-exec-1] : WebRequestContext(requestId=1751003641148, lang=zh-cn, timezone=GMT+08:00)
+1751003641148|money> 2025-06-27 12:54:01.162 INFO  --- [http-nio-9101-exec-1] : body: -
+1751003641148|money> 2025-06-27 12:54:01.171 INFO  --- [http-nio-9101-exec-1] : spend time: 9ms
+1751003641176|money> 2025-06-27 12:54:01.191 INFO  --- [http-nio-9101-exec-3] : =============================================
+1751003641176|money> 2025-06-27 12:54:01.191 INFO  --- [http-nio-9101-exec-3] : > 127.0.0.1
+1751003641176|money> 2025-06-27 12:54:01.191 INFO  --- [http-nio-9101-exec-3] : GET /money-pos/auth/own
+1751003641176|money> 2025-06-27 12:54:01.191 INFO  --- [http-nio-9101-exec-3] : WebRequestContext(requestId=1751003641176, lang=zh-cn, timezone=GMT+08:00)
+1751003641176|money> 2025-06-27 12:54:01.191 INFO  --- [http-nio-9101-exec-3] : body: -
+1751003641176|money> 2025-06-27 12:54:01.196 INFO  --- [http-nio-9101-exec-3] : spend time: 5ms
+1751003641268|money> 2025-06-27 12:54:01.292 INFO  --- [http-nio-9101-exec-5] : =============================================
+1751003641268|money> 2025-06-27 12:54:01.292 INFO  --- [http-nio-9101-exec-5] : > 127.0.0.1
+1751003641268|money> 2025-06-27 12:54:01.292 INFO  --- [http-nio-9101-exec-5] : GET /money-pos/home/count
+1751003641268|money> 2025-06-27 12:54:01.292 INFO  --- [http-nio-9101-exec-5] : WebRequestContext(requestId=1751003641268, lang=zh-cn, timezone=GMT+08:00)
+1751003641268|money> 2025-06-27 12:54:01.292 INFO  --- [http-nio-9101-exec-5] : body: -
+1751003641268|money> 2025-06-27 12:54:01.306 INFO  --- [http-nio-9101-exec-5] : spend time: 12ms
+1751026228488|money> 2025-06-27 19:10:28.519 INFO  --- [http-nio-9101-exec-6] : =============================================
+1751026228488|money> 2025-06-27 19:10:28.520 INFO  --- [http-nio-9101-exec-6] : > 127.0.0.1
+1751026228488|money> 2025-06-27 19:10:28.520 INFO  --- [http-nio-9101-exec-6] : POST /money-pos/auth/logout
+1751026228488|money> 2025-06-27 19:10:28.520 INFO  --- [http-nio-9101-exec-6] : WebRequestContext(requestId=1751026228488, lang=zh-cn, timezone=GMT+08:00)
+1751026228488|money> 2025-06-27 19:10:28.520 INFO  --- [http-nio-9101-exec-6] : body: -
+1751026228488|money> 2025-06-27 19:10:28.522 INFO  --- [http-nio-9101-exec-6] : result: null
+1751026228488|money> 2025-06-27 19:10:28.522 INFO  --- [http-nio-9101-exec-6] : spend time: 2ms
+1751026241372|money> 2025-06-27 19:10:41.383 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751026241372|money> 2025-06-27 19:10:41.383 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751026241372|money> 2025-06-27 19:10:41.383 INFO  --- [http-nio-9101-exec-10] : POST /money-pos/auth/login
+1751026241372|money> 2025-06-27 19:10:41.383 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751026241372, lang=zh-cn, timezone=GMT+08:00)
+1751026241372|money> 2025-06-27 19:10:41.383 INFO  --- [http-nio-9101-exec-10] : body: {"username":"money","password":"123"}
+1751026241372|money> 2025-06-27 19:10:41.462 INFO  --- [http-nio-9101-exec-10] : result: {"accessToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWU4YTQxYTY1YzExODFhODM3YTllZSIsImV4cCI6MTc1MzYxODI0MX0.nlRu5LDGTxQTcmWM0_trZvEEqlreovkR1OduDWlueW4","tokenType":"Bearer","refreshToken":"eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJtb25leSIsImp0aSI6IjY4NWU4YTQxYTY1YzExODFhODM3YTllZiIsImV4cCI6MTc1MzYxODI0MX0.QzKELwSalfPnuNx7h7p-K-_Wc6jLEugumeESR9pCdz0","ttl":2592000000,"refreshTtl":2592000000}
+1751026241372|money> 2025-06-27 19:10:41.463 INFO  --- [http-nio-9101-exec-10] : spend time: 79ms
+1751026241466|money> 2025-06-27 19:10:41.478 INFO  --- [http-nio-9101-exec-9] : =============================================
+1751026241466|money> 2025-06-27 19:10:41.478 INFO  --- [http-nio-9101-exec-9] : > 127.0.0.1
+1751026241466|money> 2025-06-27 19:10:41.478 INFO  --- [http-nio-9101-exec-9] : GET /money-pos/auth/router
+1751026241466|money> 2025-06-27 19:10:41.478 INFO  --- [http-nio-9101-exec-9] : WebRequestContext(requestId=1751026241466, lang=zh-cn, timezone=GMT+08:00)
+1751026241466|money> 2025-06-27 19:10:41.478 INFO  --- [http-nio-9101-exec-9] : body: -
+1751026241466|money> 2025-06-27 19:10:41.482 INFO  --- [http-nio-9101-exec-9] : spend time: 4ms
+1751026241486|money> 2025-06-27 19:10:41.497 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751026241486|money> 2025-06-27 19:10:41.497 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751026241486|money> 2025-06-27 19:10:41.497 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/auth/own
+1751026241486|money> 2025-06-27 19:10:41.497 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751026241486, lang=zh-cn, timezone=GMT+08:00)
+1751026241486|money> 2025-06-27 19:10:41.497 INFO  --- [http-nio-9101-exec-4] : body: -
+1751026241486|money> 2025-06-27 19:10:41.504 INFO  --- [http-nio-9101-exec-4] : spend time: 7ms
+1751026241547|money> 2025-06-27 19:10:41.567 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751026241547|money> 2025-06-27 19:10:41.567 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751026241547|money> 2025-06-27 19:10:41.567 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/home/count
+1751026241547|money> 2025-06-27 19:10:41.567 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751026241547, lang=zh-cn, timezone=GMT+08:00)
+1751026241547|money> 2025-06-27 19:10:41.567 INFO  --- [http-nio-9101-exec-7] : body: -
+1751026241547|money> 2025-06-27 19:10:41.576 INFO  --- [http-nio-9101-exec-7] : spend time: 9ms
+1751026246903|money> 2025-06-27 19:10:46.925 INFO  --- [http-nio-9101-exec-8] : =============================================
+1751026246903|money> 2025-06-27 19:10:46.925 INFO  --- [http-nio-9101-exec-8] : > 127.0.0.1
+1751026246903|money> 2025-06-27 19:10:46.925 INFO  --- [http-nio-9101-exec-8] : GET /money-pos/auth/own
+1751026246903|money> 2025-06-27 19:10:46.925 INFO  --- [http-nio-9101-exec-8] : WebRequestContext(requestId=1751026246903, lang=zh-cn, timezone=GMT+08:00)
+1751026246903|money> 2025-06-27 19:10:46.925 INFO  --- [http-nio-9101-exec-8] : body: -
+1751026246903|money> 2025-06-27 19:10:46.935 INFO  --- [http-nio-9101-exec-8] : spend time: 10ms
+1751026247023|money> 2025-06-27 19:10:47.043 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751026247023|money> 2025-06-27 19:10:47.043 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751026247023|money> 2025-06-27 19:10:47.043 INFO  --- [http-nio-9101-exec-2] : GET /money-pos/roles/all
+1751026247023|money> 2025-06-27 19:10:47.043 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751026247023, lang=zh-cn, timezone=GMT+08:00)
+1751026247023|money> 2025-06-27 19:10:47.043 INFO  --- [http-nio-9101-exec-2] : body: -
+1751026247023|money> 2025-06-27 19:10:47.049 INFO  --- [http-nio-9101-exec-2] : spend time: 6ms
+1751026247054|money> 2025-06-27 19:10:47.070 INFO  --- [http-nio-9101-exec-1] : =============================================
+1751026247054|money> 2025-06-27 19:10:47.070 INFO  --- [http-nio-9101-exec-1] : > 127.0.0.1
+1751026247054|money> 2025-06-27 19:10:47.070 INFO  --- [http-nio-9101-exec-1] : GET /money-pos/users?page=1&size=10
+1751026247054|money> 2025-06-27 19:10:47.070 INFO  --- [http-nio-9101-exec-1] : WebRequestContext(requestId=1751026247054, lang=zh-cn, timezone=GMT+08:00)
+1751026247054|money> 2025-06-27 19:10:47.070 INFO  --- [http-nio-9101-exec-1] : body: -
+1751026247054|money> 2025-06-27 19:10:47.087 INFO  --- [http-nio-9101-exec-1] : spend time: 17ms
+1751026247913|money> 2025-06-27 19:10:47.931 INFO  --- [http-nio-9101-exec-9] : =============================================
+1751026247913|money> 2025-06-27 19:10:47.932 INFO  --- [http-nio-9101-exec-9] : > 127.0.0.1
+1751026247913|money> 2025-06-27 19:10:47.932 INFO  --- [http-nio-9101-exec-9] : GET /money-pos/auth/own
+1751026247913|money> 2025-06-27 19:10:47.932 INFO  --- [http-nio-9101-exec-9] : WebRequestContext(requestId=1751026247913, lang=zh-cn, timezone=GMT+08:00)
+1751026247913|money> 2025-06-27 19:10:47.932 INFO  --- [http-nio-9101-exec-9] : body: -
+1751026247913|money> 2025-06-27 19:10:47.943 INFO  --- [http-nio-9101-exec-9] : spend time: 12ms
+1751026248022|money> 2025-06-27 19:10:48.039 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751026248022|money> 2025-06-27 19:10:48.039 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751026248022|money> 2025-06-27 19:10:48.039 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/permissions
+1751026248022|money> 2025-06-27 19:10:48.039 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751026248022, lang=zh-cn, timezone=GMT+08:00)
+1751026248022|money> 2025-06-27 19:10:48.039 INFO  --- [http-nio-9101-exec-4] : body: -
+1751026248022|money> 2025-06-27 19:10:48.108 INFO  --- [http-nio-9101-exec-4] : spend time: 69ms
+1751026248111|money> 2025-06-27 19:10:48.136 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751026248111|money> 2025-06-27 19:10:48.136 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751026248111|money> 2025-06-27 19:10:48.136 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/roles?page=1&size=10
+1751026248111|money> 2025-06-27 19:10:48.136 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751026248111, lang=zh-cn, timezone=GMT+08:00)
+1751026248111|money> 2025-06-27 19:10:48.136 INFO  --- [http-nio-9101-exec-7] : body: -
+1751026248111|money> 2025-06-27 19:10:48.148 INFO  --- [http-nio-9101-exec-7] : spend time: 12ms
+1751026248574|money> 2025-06-27 19:10:48.594 INFO  --- [http-nio-9101-exec-8] : =============================================
+1751026248574|money> 2025-06-27 19:10:48.594 INFO  --- [http-nio-9101-exec-8] : > 127.0.0.1
+1751026248574|money> 2025-06-27 19:10:48.594 INFO  --- [http-nio-9101-exec-8] : GET /money-pos/auth/own
+1751026248574|money> 2025-06-27 19:10:48.594 INFO  --- [http-nio-9101-exec-8] : WebRequestContext(requestId=1751026248574, lang=zh-cn, timezone=GMT+08:00)
+1751026248574|money> 2025-06-27 19:10:48.595 INFO  --- [http-nio-9101-exec-8] : body: -
+1751026248574|money> 2025-06-27 19:10:48.605 INFO  --- [http-nio-9101-exec-8] : spend time: 11ms
+1751026248645|money> 2025-06-27 19:10:48.665 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751026248645|money> 2025-06-27 19:10:48.665 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751026248645|money> 2025-06-27 19:10:48.665 INFO  --- [http-nio-9101-exec-2] : GET /money-pos/dict/detail?dict=permissionType
+1751026248645|money> 2025-06-27 19:10:48.665 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751026248645, lang=zh-cn, timezone=GMT+08:00)
+1751026248645|money> 2025-06-27 19:10:48.665 INFO  --- [http-nio-9101-exec-2] : body: -
+1751026248645|money> 2025-06-27 19:10:48.667 INFO  --- [http-nio-9101-exec-2] : spend time: 2ms
+1751026248672|money> 2025-06-27 19:10:48.682 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751026248672|money> 2025-06-27 19:10:48.682 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751026248672|money> 2025-06-27 19:10:48.682 INFO  --- [http-nio-9101-exec-10] : GET /money-pos/permissions
+1751026248672|money> 2025-06-27 19:10:48.682 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751026248672, lang=zh-cn, timezone=GMT+08:00)
+1751026248672|money> 2025-06-27 19:10:48.682 INFO  --- [http-nio-9101-exec-10] : body: -
+1751026248672|money> 2025-06-27 19:10:48.746 INFO  --- [http-nio-9101-exec-10] : spend time: 64ms
+1751026249123|money> 2025-06-27 19:10:49.138 INFO  --- [http-nio-9101-exec-1] : =============================================
+1751026249123|money> 2025-06-27 19:10:49.138 INFO  --- [http-nio-9101-exec-1] : > 127.0.0.1
+1751026249123|money> 2025-06-27 19:10:49.138 INFO  --- [http-nio-9101-exec-1] : GET /money-pos/auth/own
+1751026249123|money> 2025-06-27 19:10:49.138 INFO  --- [http-nio-9101-exec-1] : WebRequestContext(requestId=1751026249123, lang=zh-cn, timezone=GMT+08:00)
+1751026249123|money> 2025-06-27 19:10:49.138 INFO  --- [http-nio-9101-exec-1] : body: -
+1751026249123|money> 2025-06-27 19:10:49.150 INFO  --- [http-nio-9101-exec-1] : spend time: 12ms
+1751026249182|money> 2025-06-27 19:10:49.213 INFO  --- [http-nio-9101-exec-3] : =============================================
+1751026249182|money> 2025-06-27 19:10:49.213 INFO  --- [http-nio-9101-exec-3] : > 127.0.0.1
+1751026249182|money> 2025-06-27 19:10:49.213 INFO  --- [http-nio-9101-exec-3] : GET /money-pos/dict?page=1&size=10
+1751026249182|money> 2025-06-27 19:10:49.213 INFO  --- [http-nio-9101-exec-3] : WebRequestContext(requestId=1751026249182, lang=zh-cn, timezone=GMT+08:00)
+1751026249182|money> 2025-06-27 19:10:49.213 INFO  --- [http-nio-9101-exec-3] : body: -
+1751026249182|money> 2025-06-27 19:10:49.219 INFO  --- [http-nio-9101-exec-3] : spend time: 6ms
+1751026249729|money> 2025-06-27 19:10:49.750 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751026249729|money> 2025-06-27 19:10:49.750 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751026249729|money> 2025-06-27 19:10:49.750 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/auth/own
+1751026249729|money> 2025-06-27 19:10:49.750 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751026249729, lang=zh-cn, timezone=GMT+08:00)
+1751026249729|money> 2025-06-27 19:10:49.750 INFO  --- [http-nio-9101-exec-4] : body: -
+1751026249729|money> 2025-06-27 19:10:49.760 INFO  --- [http-nio-9101-exec-4] : spend time: 10ms
+1751026249789|money> 2025-06-27 19:10:49.808 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751026249789|money> 2025-06-27 19:10:49.808 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751026249789|money> 2025-06-27 19:10:49.808 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/tenants
+1751026249789|money> 2025-06-27 19:10:49.808 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751026249789, lang=zh-cn, timezone=GMT+08:00)
+1751026249789|money> 2025-06-27 19:10:49.808 INFO  --- [http-nio-9101-exec-7] : body: -
+1751026249789|money> 2025-06-27 19:10:49.814 INFO  --- [http-nio-9101-exec-7] : spend time: 6ms
+1751026250297|money> 2025-06-27 19:10:50.313 INFO  --- [http-nio-9101-exec-8] : =============================================
+1751026250297|money> 2025-06-27 19:10:50.314 INFO  --- [http-nio-9101-exec-8] : > 127.0.0.1
+1751026250297|money> 2025-06-27 19:10:50.314 INFO  --- [http-nio-9101-exec-8] : GET /money-pos/auth/own
+1751026250297|money> 2025-06-27 19:10:50.314 INFO  --- [http-nio-9101-exec-8] : WebRequestContext(requestId=1751026250297, lang=zh-cn, timezone=GMT+08:00)
+1751026250297|money> 2025-06-27 19:10:50.314 INFO  --- [http-nio-9101-exec-8] : body: -
+1751026250297|money> 2025-06-27 19:10:50.326 INFO  --- [http-nio-9101-exec-8] : spend time: 13ms
+1751026250513|money> 2025-06-27 19:10:50.531 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751026250513|money> 2025-06-27 19:10:50.531 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751026250513|money> 2025-06-27 19:10:50.531 INFO  --- [http-nio-9101-exec-2] : GET /money-pos/pos/goods
+1751026250513|money> 2025-06-27 19:10:50.531 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751026250513, lang=zh-cn, timezone=GMT+08:00)
+1751026250513|money> 2025-06-27 19:10:50.531 INFO  --- [http-nio-9101-exec-2] : body: -
+1751026250513|money> 2025-06-27 19:10:50.547 INFO  --- [http-nio-9101-exec-2] : spend time: 16ms
+1751026250554|money> 2025-06-27 19:10:50.567 INFO  --- [http-nio-9101-exec-1] : =============================================
+1751026250554|money> 2025-06-27 19:10:50.567 INFO  --- [http-nio-9101-exec-1] : > 127.0.0.1
+1751026250554|money> 2025-06-27 19:10:50.567 INFO  --- [http-nio-9101-exec-1] : GET /money-pos/pos/members
+1751026250554|money> 2025-06-27 19:10:50.567 INFO  --- [http-nio-9101-exec-1] : WebRequestContext(requestId=1751026250554, lang=zh-cn, timezone=GMT+08:00)
+1751026250554|money> 2025-06-27 19:10:50.567 INFO  --- [http-nio-9101-exec-1] : body: -
+1751026250554|money> 2025-06-27 19:10:50.582 INFO  --- [http-nio-9101-exec-1] : spend time: 15ms
+1751026251725|money> 2025-06-27 19:10:51.747 INFO  --- [http-nio-9101-exec-9] : =============================================
+1751026251725|money> 2025-06-27 19:10:51.747 INFO  --- [http-nio-9101-exec-9] : > 127.0.0.1
+1751026251725|money> 2025-06-27 19:10:51.747 INFO  --- [http-nio-9101-exec-9] : GET /money-pos/auth/own
+1751026251725|money> 2025-06-27 19:10:51.747 INFO  --- [http-nio-9101-exec-9] : WebRequestContext(requestId=1751026251725, lang=zh-cn, timezone=GMT+08:00)
+1751026251725|money> 2025-06-27 19:10:51.747 INFO  --- [http-nio-9101-exec-9] : body: -
+1751026251725|money> 2025-06-27 19:10:51.754 INFO  --- [http-nio-9101-exec-9] : spend time: 7ms
+1751026251879|money> 2025-06-27 19:10:51.901 INFO  --- [http-nio-9101-exec-4] : =============================================
+1751026251879|money> 2025-06-27 19:10:51.901 INFO  --- [http-nio-9101-exec-4] : > 127.0.0.1
+1751026251879|money> 2025-06-27 19:10:51.901 INFO  --- [http-nio-9101-exec-4] : GET /money-pos/dict/detail?dict=orderStatus
+1751026251879|money> 2025-06-27 19:10:51.901 INFO  --- [http-nio-9101-exec-4] : WebRequestContext(requestId=1751026251879, lang=zh-cn, timezone=GMT+08:00)
+1751026251879|money> 2025-06-27 19:10:51.901 INFO  --- [http-nio-9101-exec-4] : body: -
+1751026251879|money> 2025-06-27 19:10:51.903 INFO  --- [http-nio-9101-exec-4] : spend time: 2ms
+1751026251908|money> 2025-06-27 19:10:51.935 INFO  --- [http-nio-9101-exec-7] : =============================================
+1751026251908|money> 2025-06-27 19:10:51.935 INFO  --- [http-nio-9101-exec-7] : > 127.0.0.1
+1751026251908|money> 2025-06-27 19:10:51.935 INFO  --- [http-nio-9101-exec-7] : GET /money-pos/oms/order?page=1&size=10&startTime=2025-06-01+00:00:00&endTime=2025-06-30+23:59:59
+1751026251908|money> 2025-06-27 19:10:51.935 INFO  --- [http-nio-9101-exec-7] : WebRequestContext(requestId=1751026251908, lang=zh-cn, timezone=GMT+08:00)
+1751026251908|money> 2025-06-27 19:10:51.935 INFO  --- [http-nio-9101-exec-7] : body: -
+1751026251908|money> 2025-06-27 19:10:51.951 INFO  --- [http-nio-9101-exec-7] : spend time: 16ms
+1751026251957|money> 2025-06-27 19:10:51.984 INFO  --- [http-nio-9101-exec-6] : =============================================
+1751026251957|money> 2025-06-27 19:10:51.985 INFO  --- [http-nio-9101-exec-6] : > 127.0.0.1
+1751026251957|money> 2025-06-27 19:10:51.985 INFO  --- [http-nio-9101-exec-6] : GET /money-pos/oms/order/count?startTime=2025-06-01+00:00:00&endTime=2025-06-30+23:59:59
+1751026251957|money> 2025-06-27 19:10:51.985 INFO  --- [http-nio-9101-exec-6] : WebRequestContext(requestId=1751026251957, lang=zh-cn, timezone=GMT+08:00)
+1751026251957|money> 2025-06-27 19:10:51.985 INFO  --- [http-nio-9101-exec-6] : body: -
+1751026251957|money> 2025-06-27 19:10:51.987 INFO  --- [http-nio-9101-exec-6] : spend time: 3ms
+1751026253117|money> 2025-06-27 19:10:53.137 INFO  --- [http-nio-9101-exec-2] : =============================================
+1751026253117|money> 2025-06-27 19:10:53.137 INFO  --- [http-nio-9101-exec-2] : > 127.0.0.1
+1751026253117|money> 2025-06-27 19:10:53.137 INFO  --- [http-nio-9101-exec-2] : GET /money-pos/auth/own
+1751026253117|money> 2025-06-27 19:10:53.137 INFO  --- [http-nio-9101-exec-2] : WebRequestContext(requestId=1751026253117, lang=zh-cn, timezone=GMT+08:00)
+1751026253117|money> 2025-06-27 19:10:53.137 INFO  --- [http-nio-9101-exec-2] : body: -
+1751026253117|money> 2025-06-27 19:10:53.146 INFO  --- [http-nio-9101-exec-2] : spend time: 9ms
+1751026253155|money> 2025-06-27 19:10:53.167 INFO  --- [http-nio-9101-exec-10] : =============================================
+1751026253155|money> 2025-06-27 19:10:53.167 INFO  --- [http-nio-9101-exec-10] : > 127.0.0.1
+1751026253155|money> 2025-06-27 19:10:53.167 INFO  --- [http-nio-9101-exec-10] : GET /money-pos/home/count
+1751026253155|money> 2025-06-27 19:10:53.167 INFO  --- [http-nio-9101-exec-10] : WebRequestContext(requestId=1751026253155, lang=zh-cn, timezone=GMT+08:00)
+1751026253155|money> 2025-06-27 19:10:53.167 INFO  --- [http-nio-9101-exec-10] : body: -
+1751026253155|money> 2025-06-27 19:10:53.175 INFO  --- [http-nio-9101-exec-10] : spend time: 8ms

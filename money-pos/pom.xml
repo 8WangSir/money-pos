@@ -9,7 +9,7 @@
     <packaging>pom</packaging>
 
     <name>money-pos</name>
-    <description>麦尼收银系统</description>
+    <description>慕涵美业收银系统</description>
 
     <properties>
         <revision>1.0.0</revision>

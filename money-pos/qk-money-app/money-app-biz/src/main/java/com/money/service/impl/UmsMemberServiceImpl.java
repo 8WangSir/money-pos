@@ -82,7 +82,7 @@ public class UmsMemberServiceImpl extends ServiceImpl<UmsMemberMapper, UmsMember
         // 加总消费金额 加消费抵用券 减当前抵用券 消费次数加一
         this.lambdaUpdate().setSql("consume_amount = consume_amount + " + amount +
                 ", consume_coupon = consume_coupon + " + coupon +
-                ", coupon = coupon - " + coupon +
+                ", coupon = coupon - " + amount +
                 ", consume_times = consume_times + 1").eq(UmsMember::getId, id).update();
     }
 

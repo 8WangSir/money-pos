@@ -1,0 +1,1 @@
+import{r}from"./index-CN9ujPog.js";const e={list:s=>r({url:"/permissions",method:"GET",params:s}),add:s=>r({url:"/permissions",method:"POST",data:s}),edit:s=>r({url:"/permissions",method:"PUT",data:s}),del:s=>r({url:"/permissions",method:"DELETE",data:s})};export{e as p};

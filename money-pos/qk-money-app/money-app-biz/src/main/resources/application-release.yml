@@ -1,0 +1,71 @@
+spring:
+  config:
+    import: oss.properties
+  # H2 内嵌数据库（MySQL 兼容模式）
+  datasource:
+    name: h2
+    url: jdbc:h2:file:./data/money_pos;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+    hikari:
+      minimum-idle: 2
+      idle-timeout: 180000
+      maximum-pool-size: 10
+      auto-commit: true
+      pool-name: MyHikariCP
+      max-lifetime: 1800000
+      connection-timeout: 30000
+      connection-test-query: SELECT 1
+  # 排除 Redis 自动配置
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+  # 初始化数据库
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema-h2.sql
+      data-locations: classpath:data-h2.sql
+      continue-on-error: true
+
+# 关闭 Spring Boot Admin 客户端
+spring.boot.admin.client.enabled: false
+
+# 关闭 XXL-JOB
+xxl.job.enabled: false
+
+# actuator
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: ALWAYS
+
+money:
+  security:
+    ignore:
+      pattern:
+        - /error/**
+        - /actuator/**
+        - /swagger**/**
+        - /webjars/**
+        - /v3/**
+        - /assets/**
+        - /test/**
+        - /static/**
+        - /dist/**
+        - /*.html
+        - /*.svg
+        - /*.js
+        - /*.css
+        - /*.png
+        - /*.jpg
+        - /*.jpeg
+        - /*.ico
+        - /money-pos/**
+        - /
+        - /api/auth/login

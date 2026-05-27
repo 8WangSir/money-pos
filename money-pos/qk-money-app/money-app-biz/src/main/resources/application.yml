@@ -7,7 +7,7 @@ spring:
   application:
     name: money-pos
   profiles:
-    active: dev # 默认开发环境
+    active: release # 默认发布环境（H2内嵌数据库）
     include: [ money ]
 
 #mybatis-plus:

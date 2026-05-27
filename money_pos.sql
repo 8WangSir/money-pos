@@ -36,7 +36,7 @@ CREATE TABLE `gms_brand`  (
   `update_time` datetime NOT NULL,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '商品品牌表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '商品品牌表' ;
 
 -- ----------------------------
 -- Table structure for gms_goods
@@ -66,7 +66,7 @@ CREATE TABLE `gms_goods`  (
   `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '商品表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '商品表' ;
 
 -- ----------------------------
 -- Records of gms_goods
@@ -120,7 +120,7 @@ CREATE TABLE `gms_goods_category`  (
   `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '商品分类表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '商品分类表' ;
 
 -- ----------------------------
 -- Records of gms_goods_category
@@ -156,7 +156,7 @@ CREATE TABLE `oms_order`  (
   `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `tenant_id` bigint NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '订单表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '订单表' ;
 
 -- ----------------------------
 -- Records of oms_order
@@ -186,7 +186,7 @@ CREATE TABLE `oms_order_detail`  (
   `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '订单明细表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '订单明细表' ;
 
 -- ----------------------------
 -- Records of oms_order_detail
@@ -206,7 +206,7 @@ CREATE TABLE `oms_order_log`  (
   `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '订单操作日志' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '订单操作日志' ;
 
 -- ----------------------------
 -- Records of oms_order_log
@@ -225,7 +225,7 @@ CREATE TABLE `provinces`  (
   `district_geocode` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL,
   `lon` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL,
   `lat` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci ROW_FORMAT = DYNAMIC;
+)  ;
 
 -- ----------------------------
 -- Records of provinces
@@ -3645,7 +3645,7 @@ CREATE TABLE `sys_dict`  (
   `update_time` datetime NOT NULL,
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uk_dict_name`(`dict_name` ASC) USING BTREE COMMENT '字典名称唯一'
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci ROW_FORMAT = DYNAMIC;
+)  ;
 
 -- ----------------------------
 -- Records of sys_dict
@@ -3672,7 +3672,7 @@ CREATE TABLE `sys_dict_detail`  (
   `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   `update_time` datetime NOT NULL,
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci ROW_FORMAT = DYNAMIC;
+)  ;
 
 -- ----------------------------
 -- Records of sys_dict_detail
@@ -3714,7 +3714,7 @@ CREATE TABLE `sys_permission`  (
   `update_time` datetime NOT NULL,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '资源权限表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '资源权限表' ;
 
 -- ----------------------------
 -- Records of sys_permission
@@ -3779,7 +3779,7 @@ CREATE TABLE `sys_role`  (
   `update_time` datetime NOT NULL,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '角色表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '角色表' ;
 
 -- ----------------------------
 -- Records of sys_role
@@ -3798,7 +3798,7 @@ CREATE TABLE `sys_role_permission_relation`  (
   `role_id` bigint UNSIGNED NOT NULL COMMENT '角色id',
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '角色资源权限关联表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '角色资源权限关联表' ;
 
 -- ----------------------------
 -- Records of sys_role_permission_relation
@@ -3845,7 +3845,7 @@ CREATE TABLE `sys_tenant`  (
   `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0,
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci ROW_FORMAT = DYNAMIC;
+)  ;
 
 -- ----------------------------
 -- Records of sys_tenant
@@ -3875,7 +3875,7 @@ CREATE TABLE `sys_user`  (
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE,
   UNIQUE INDEX `uniq_username`(`username` ASC, `tenant_id` ASC) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '用户表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '用户表' ;
 
 -- ----------------------------
 -- Records of sys_user
@@ -3894,7 +3894,7 @@ CREATE TABLE `sys_user_role_relation`  (
   `role_id` bigint UNSIGNED NOT NULL COMMENT '角色id',
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '用户角色关联表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '用户角色关联表' ;
 
 -- ----------------------------
 -- Records of sys_user_role_relation
@@ -3930,7 +3930,7 @@ CREATE TABLE `ums_member`  (
   `update_time` datetime NOT NULL,
   `tenant_id` bigint UNSIGNED NOT NULL DEFAULT 0 COMMENT '租户id',
   PRIMARY KEY (`id`) USING BTREE
-) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '会员表' ROW_FORMAT = DYNAMIC;
+)  COMMENT = '会员表' ;
 
 -- ----------------------------
 -- Records of ums_member

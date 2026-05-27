@@ -84,6 +84,20 @@ money:
         - /v3/**
         - /assets/**
         - /test/**
+        - /static/**
+        - /dist/**
+        - /*.html
+        - /*.svg
+        - /*.js
+        - /*.css
+        - /*.png
+        - /*.jpg
+        - /*.jpeg
+        - /*.ico
+        - /money-pos/**
+        - /
+        - /api/auth/login
+
   # 邮件服务
   mail:
     host: smtp.shahow.top # 邮箱服务器

@@ -1,0 +1,1 @@
+import{g as s,e as a,f as t,$ as r}from"./index-CN9ujPog.js";const o={class:"flex-1 rounded-md bg-base-100 sm:m-2 my-1 p-5"},c={class:"grid gap-6"},d={__name:"PageWrapper",props:{class:{type:String,default:""}},setup(n){return(e,p)=>(a(),s("main",o,[t("div",c,[r(e.$slots,"default")])]))}};export{d as _};

@@ -1802,3 +1802,132 @@ Error starting ApplicationContext. To display the conditions report re-run your 
 1779891330579|money> 2026-05-27 22:15:30.590 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
 1779891330579|money> 2026-05-27 22:15:30.590 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/gms/goods
 1779891330579|money> 2026-05-27 22:15:30.648 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+|> 2026-05-27 23:34:09.290 INFO  --- [main] com.money.QkMoneyApplication : Starting QkMoneyApplication using Java 1.8.0_202 on LAPTOP-3H68V1HV with PID 48856 (D:\idea2024\project\money-pos\money-pos\qk-money-app\money-app-biz\target\classes started by wangw in D:\idea2024\project\money-pos)
+|> 2026-05-27 23:34:09.291 INFO  --- [main] com.money.QkMoneyApplication : The following 2 profiles are active: "money", "release"
+|> 2026-05-27 23:34:10.976 INFO  --- [main] o.s.b.w.e.tomcat.TomcatWebServer : Tomcat initialized with port(s): 9101 (http)
+|> 2026-05-27 23:34:10.985 INFO  --- [main] o.a.catalina.core.StandardService : Starting service [Tomcat]
+|> 2026-05-27 23:34:10.985 INFO  --- [main] o.a.catalina.core.StandardEngine : Starting Servlet engine: [Apache Tomcat/9.0.83]
+|> 2026-05-27 23:34:11.153 INFO  --- [main] o.a.c.c.C.[.[localhost].[/money-pos] : Initializing Spring embedded WebApplicationContext
+|> 2026-05-27 23:34:11.153 INFO  --- [main] o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1819 ms
+|> 2026-05-27 23:34:11.315 INFO  --- [main] c.m.s.component.SecurityTokenSupport : Token认证策略为 jwt，TokenStrategy = com.money.security.SecurityConfiguration$2@104a287c
+|> 2026-05-27 23:34:11.469 INFO  --- [main] com.zaxxer.hikari.HikariDataSource : MyHikariCP - Starting...
+|> 2026-05-27 23:34:12.615 INFO  --- [main] o.a.catalina.core.StandardService : Stopping service [Tomcat]
+|> 2026-05-27 23:34:12.628 INFO  --- [main] o.s.b.a.l.ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+|> 2026-05-27 23:35:15.577 INFO  --- [main] com.money.QkMoneyApplication : Starting QkMoneyApplication using Java 1.8.0_202 on LAPTOP-3H68V1HV with PID 35032 (D:\idea2024\project\money-pos\money-pos\qk-money-app\money-app-biz\target\classes started by wangw in D:\idea2024\project\money-pos)
+|> 2026-05-27 23:35:15.580 INFO  --- [main] com.money.QkMoneyApplication : The following 2 profiles are active: "money", "release"
+|> 2026-05-27 23:35:17.111 INFO  --- [main] o.s.b.w.e.tomcat.TomcatWebServer : Tomcat initialized with port(s): 9101 (http)
+|> 2026-05-27 23:35:17.122 INFO  --- [main] o.a.catalina.core.StandardService : Starting service [Tomcat]
+|> 2026-05-27 23:35:17.122 INFO  --- [main] o.a.catalina.core.StandardEngine : Starting Servlet engine: [Apache Tomcat/9.0.83]
+|> 2026-05-27 23:35:17.270 INFO  --- [main] o.a.c.c.C.[.[localhost].[/money-pos] : Initializing Spring embedded WebApplicationContext
+|> 2026-05-27 23:35:17.270 INFO  --- [main] o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1649 ms
+|> 2026-05-27 23:35:17.423 INFO  --- [main] c.m.s.component.SecurityTokenSupport : Token认证策略为 jwt，TokenStrategy = com.money.security.SecurityConfiguration$2@32e5af53
+|> 2026-05-27 23:35:17.558 INFO  --- [main] com.zaxxer.hikari.HikariDataSource : MyHikariCP - Starting...
+|> 2026-05-27 23:35:17.815 INFO  --- [main] com.zaxxer.hikari.HikariDataSource : MyHikariCP - Start completed.
+|> 2026-05-27 23:35:18.970 INFO  --- [main] com.money.web.i18n.I18nSupport : 预加载多语言文件, 支持语言：[en]
+|> 2026-05-27 23:35:18.975 INFO  --- [main] c.m.swagger.Swagger3Configuration : 开启Swagger3：http://{host}/{context-path}/swagger-ui.html
+|> 2026-05-27 23:35:19.268 INFO  --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+|> 2026-05-27 23:35:19.549 INFO  --- [main] o.s.b.a.e.web.EndpointLinksResolver : Exposing 2 endpoint(s) beneath base path '/actuator'
+|> 2026-05-27 23:35:19.564 INFO  --- [main] o.s.s.web.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@21ba0d33, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@afb7b03, org.springframework.security.web.context.SecurityContextPersistenceFilter@5d3f8661, org.springframework.security.web.header.HeaderWriterFilter@2a9f8d47, org.springframework.web.filter.CorsFilter@4fd63c43, com.money.security.component.JwtAuthenticationFilter@949d347, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1df9f7c6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4b5aa48b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7d483ebe, org.springframework.security.web.session.SessionManagementFilter@51297528, org.springframework.security.web.access.ExceptionTranslationFilter@4ce18cec, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@7c0ff7a0]
+|> 2026-05-27 23:35:19.948 INFO  --- [main] o.s.b.w.e.tomcat.TomcatWebServer : Tomcat started on port(s): 9101 (http) with context path '/money-pos'
+|> 2026-05-27 23:35:19.960 INFO  --- [main] com.money.QkMoneyApplication : Started QkMoneyApplication in 4.812 seconds (JVM running for 5.685)
+|> 2026-05-27 23:35:20.759 INFO  --- [RMI TCP Connection(1)-192.168.1.2] o.a.c.c.C.[.[localhost].[/money-pos] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+|> 2026-05-27 23:35:20.759 INFO  --- [RMI TCP Connection(1)-192.168.1.2] o.s.web.servlet.DispatcherServlet : Initializing Servlet 'dispatcherServlet'
+|> 2026-05-27 23:35:20.761 INFO  --- [RMI TCP Connection(1)-192.168.1.2] o.s.web.servlet.DispatcherServlet : Completed initialization in 2 ms
+|> 2026-05-27 23:35:27.047 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:27.049 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/
+|> 2026-05-27 23:35:27.400 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:27.400 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/index-BTXKzUSZ.css
+|> 2026-05-27 23:35:27.402 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:27.402 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/index-CN9ujPog.js
+1779896127449|> 2026-05-27 23:35:27.471 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1779896127449|> 2026-05-27 23:35:27.473 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/api/auth/router
+|> 2026-05-27 23:35:27.910 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:27.910 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/vite.svg
+1779896127449|> 2026-05-27 23:35:31.644 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1779896131759|> 2026-05-27 23:35:31.767 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+1779896131759|> 2026-05-27 23:35:31.767 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/api/auth/own
+1779896131759|> 2026-05-27 23:35:31.782 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+|> 2026-05-27 23:35:31.813 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.813 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/index-BB0GIFRp.js
+|> 2026-05-27 23:35:31.814 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.814 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-form-item-l0sNRNKZ.js
+|> 2026-05-27 23:35:31.816 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.816 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-progress-C5VVj0re.js
+|> 2026-05-27 23:35:31.825 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.825 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-input-D0QJWgJk.css
+|> 2026-05-27 23:35:31.829 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.829 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-form-CKZiX9BY.css
+|> 2026-05-27 23:35:31.832 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.832 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-progress-0eVYrn86.css
+|> 2026-05-27 23:35:31.834 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.834 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-checkbox-RI4HkaMh.css
+|> 2026-05-27 23:35:31.839 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.839 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-table-column-DPuHzt5z.css
+|money> 2026-05-27 23:35:31.841 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+|money> 2026-05-27 23:35:31.841 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-image-viewer-FHru2bB8.css
+|money> 2026-05-27 23:35:31.845 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+|money> 2026-05-27 23:35:31.845 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-dialog-C24nQuEE.css
+|> 2026-05-27 23:35:31.848 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.848 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/MoneyForm-BEZJ7Qne.css
+|> 2026-05-27 23:35:31.851 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.851 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-overlay-CUAhHdWP.css
+|> 2026-05-27 23:35:31.855 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.855 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/MoneyCUD-CV_w8Gm3.css
+|> 2026-05-27 23:35:31.857 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.857 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-tree-C2sTlbKd.css
+|> 2026-05-27 23:35:31.860 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.860 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/GoodsCategory-C9tFwKOS.css
+|> 2026-05-27 23:35:31.868 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.868 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/index-N69zgO1w.css
+|> 2026-05-27 23:35:31.872 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.872 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/cloneDeep-s320lGHt.js
+|> 2026-05-27 23:35:31.872 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.872 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-form-Azk32V1-.js
+|money> 2026-05-27 23:35:31.880 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+|money> 2026-05-27 23:35:31.880 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-input-DHX3Ri8a.js
+|money> 2026-05-27 23:35:31.884 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+|money> 2026-05-27 23:35:31.884 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-image-viewer-BKCczey6.js
+|> 2026-05-27 23:35:31.891 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.891 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-table-column-ME0iP3A3.js
+|> 2026-05-27 23:35:31.895 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.895 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-checkbox-DiCOoiDI.js
+|> 2026-05-27 23:35:31.897 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.897 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/MoneyCUD-BPYOBqmC.js
+|> 2026-05-27 23:35:31.913 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.913 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/MoneyForm-Dn7Sobjv.js
+|> 2026-05-27 23:35:31.917 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.917 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-dialog-BqfaHeNV.js
+|> 2026-05-27 23:35:31.926 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.926 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/index-CkFLW7Ls.js
+|> 2026-05-27 23:35:31.926 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.926 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/strings-x4TrPtXZ.js
+|> 2026-05-27 23:35:31.931 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.931 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/PageWrapper-CrQmE5lM.js
+|money> 2026-05-27 23:35:31.935 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+|money> 2026-05-27 23:35:31.935 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/MoneyUD-xwa8BjM6.js
+|money> 2026-05-27 23:35:31.940 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : =============================================
+|money> 2026-05-27 23:35:31.940 INFO  --- [http-nio-9101-exec-5] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/ComputeInput-CGvnOPWK.js
+|> 2026-05-27 23:35:31.941 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.941 INFO  --- [http-nio-9101-exec-7] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/index.es-BW_FzNZC.js
+|> 2026-05-27 23:35:31.946 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.946 INFO  --- [http-nio-9101-exec-6] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/GoodsCategory-GRsUjFtr.js
+|> 2026-05-27 23:35:31.951 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.951 INFO  --- [http-nio-9101-exec-2] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/el-tree-BPMnSlfV.js
+|> 2026-05-27 23:35:31.957 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.957 INFO  --- [http-nio-9101-exec-10] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/brand-B_XcsJZX.js
+|> 2026-05-27 23:35:31.958 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : =============================================
+|> 2026-05-27 23:35:31.958 INFO  --- [http-nio-9101-exec-8] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/assets/dict-D89qvfMQ.js
+1779896132532|> 2026-05-27 23:35:32.554 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : =============================================
+1779896132532|> 2026-05-27 23:35:32.554 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/api/gms/brand/select
+1779896132532|> 2026-05-27 23:35:32.554 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : =============================================
+1779896132532|> 2026-05-27 23:35:32.554 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/api/gms/goodsCategory/tree
+1779896132532|> 2026-05-27 23:35:32.566 INFO  --- [http-nio-9101-exec-3] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1779896132532|> 2026-05-27 23:35:32.571 INFO  --- [http-nio-9101-exec-9] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1779896132592|> 2026-05-27 23:35:32.597 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : =============================================
+1779896132592|> 2026-05-27 23:35:32.597 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/api/gms/goodsCategory/select
+1779896132592|> 2026-05-27 23:35:32.607 INFO  --- [http-nio-9101-exec-1] c.m.s.c.JwtAuthenticationFilter : 认证成功：money
+1779896132628|money> 2026-05-27 23:35:32.633 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : =============================================
+1779896132628|money> 2026-05-27 23:35:32.634 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 请求认证 GET /money-pos/api/dict/detail
+1779896132628|money> 2026-05-27 23:35:32.643 INFO  --- [http-nio-9101-exec-4] c.m.s.c.JwtAuthenticationFilter : 认证成功：money

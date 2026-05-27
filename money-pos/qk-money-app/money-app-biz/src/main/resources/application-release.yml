@@ -24,7 +24,7 @@ spring:
   # 初始化数据库
   sql:
     init:
-      mode: always
+      mode: embedded
       schema-locations: classpath:schema-h2.sql
       data-locations: classpath:data-h2.sql
       continue-on-error: true

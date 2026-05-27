@@ -1,0 +1,573 @@
+2026-05-27 20:37:52 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, [*]value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) )"; expected "identifier"; SQL statement:
+CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) ) [42001-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1, 'permissionType', 'DIR', '目录', '', 1, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (2, 'permissionType', 'MENU', '菜单', '', 2, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (3, 'permissionType', 'BUTTON', '按钮', '', 3, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418407601614850, 'memberType', 'MEMBER', '普通会员', '', 1, 0, 'money', '2023-02-25 17:49:56', 'money', '2023-02-25 17:49:56') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418527323828226, 'memberType', 'HJ_VIP', '黄金会员', '', 2, 0, 'money', '2023-02-25 17:50:25', 'money', '2023-02-25 17:50:25') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418584148258818, 'memberType', 'BJ_VIP', '铂金会员', '', 3, 0, 'money', '2023-02-25 17:50:38', 'money', '2023-02-25 17:50:38') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745263274082306, 'goodsStatus', 'SALE', '在售', '', 1, 0, 'money', '2023-02-26 15:28:45', 'money', '2023-02-26 15:28:45') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745293364019202, 'goodsStatus', 'SOLD_OUT', '售罄', '', 2, 0, 'money', '2023-02-26 15:28:52', 'money', '2023-02-26 15:28:52') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745331712540673, 'goodsStatus', 'UN_SHELVE', '下架', '', 3, 0, 'money', '2023-02-26 15:29:01', 'money', '2023-02-26 15:29:01') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751322239791106, 'OrderStatus', 'PAID', '已支付', '', 1, 0, 'money', '2023-02-26 15:52:49', 'money', '2023-02-26 15:52:49') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751418805252098, 'OrderStatus', 'RETURN', '已退单', '', 2, 0, 'money', '2023-02-26 15:53:12', 'money', '2023-02-26 15:53:20') [42102-214]
+2026-05-27 20:37:53 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1630931426294759425, 'memberType', 'INNER', '内部会员', '', 4, 0, 'money', '2023-03-01 22:02:08', 'money', '2023-03-01 22:02:13') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, [*]value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) )"; expected "identifier"; SQL statement:
+CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) ) [42001-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1, 'permissionType', 'DIR', '目录', '', 1, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (2, 'permissionType', 'MENU', '菜单', '', 2, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (3, 'permissionType', 'BUTTON', '按钮', '', 3, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418407601614850, 'memberType', 'MEMBER', '普通会员', '', 1, 0, 'money', '2023-02-25 17:49:56', 'money', '2023-02-25 17:49:56') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418527323828226, 'memberType', 'HJ_VIP', '黄金会员', '', 2, 0, 'money', '2023-02-25 17:50:25', 'money', '2023-02-25 17:50:25') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418584148258818, 'memberType', 'BJ_VIP', '铂金会员', '', 3, 0, 'money', '2023-02-25 17:50:38', 'money', '2023-02-25 17:50:38') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745263274082306, 'goodsStatus', 'SALE', '在售', '', 1, 0, 'money', '2023-02-26 15:28:45', 'money', '2023-02-26 15:28:45') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745293364019202, 'goodsStatus', 'SOLD_OUT', '售罄', '', 2, 0, 'money', '2023-02-26 15:28:52', 'money', '2023-02-26 15:28:52') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745331712540673, 'goodsStatus', 'UN_SHELVE', '下架', '', 3, 0, 'money', '2023-02-26 15:29:01', 'money', '2023-02-26 15:29:01') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751322239791106, 'OrderStatus', 'PAID', '已支付', '', 1, 0, 'money', '2023-02-26 15:52:49', 'money', '2023-02-26 15:52:49') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751418805252098, 'OrderStatus', 'RETURN', '已退单', '', 2, 0, 'money', '2023-02-26 15:53:12', 'money', '2023-02-26 15:53:20') [42102-214]
+2026-05-27 22:05:48 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1630931426294759425, 'memberType', 'INNER', '内部会员', '', 4, 0, 'money', '2023-03-01 22:02:08', 'money', '2023-03-01 22:02:13') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, [*]value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) )"; expected "identifier"; SQL statement:
+CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) ) [42001-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1, 'permissionType', 'DIR', '目录', '', 1, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (2, 'permissionType', 'MENU', '菜单', '', 2, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (3, 'permissionType', 'BUTTON', '按钮', '', 3, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418407601614850, 'memberType', 'MEMBER', '普通会员', '', 1, 0, 'money', '2023-02-25 17:49:56', 'money', '2023-02-25 17:49:56') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418527323828226, 'memberType', 'HJ_VIP', '黄金会员', '', 2, 0, 'money', '2023-02-25 17:50:25', 'money', '2023-02-25 17:50:25') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418584148258818, 'memberType', 'BJ_VIP', '铂金会员', '', 3, 0, 'money', '2023-02-25 17:50:38', 'money', '2023-02-25 17:50:38') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745263274082306, 'goodsStatus', 'SALE', '在售', '', 1, 0, 'money', '2023-02-26 15:28:45', 'money', '2023-02-26 15:28:45') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745293364019202, 'goodsStatus', 'SOLD_OUT', '售罄', '', 2, 0, 'money', '2023-02-26 15:28:52', 'money', '2023-02-26 15:28:52') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745331712540673, 'goodsStatus', 'UN_SHELVE', '下架', '', 3, 0, 'money', '2023-02-26 15:29:01', 'money', '2023-02-26 15:29:01') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751322239791106, 'OrderStatus', 'PAID', '已支付', '', 1, 0, 'money', '2023-02-26 15:52:49', 'money', '2023-02-26 15:52:49') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751418805252098, 'OrderStatus', 'RETURN', '已退单', '', 2, 0, 'money', '2023-02-26 15:53:12', 'money', '2023-02-26 15:53:20') [42102-214]
+2026-05-27 22:07:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1630931426294759425, 'memberType', 'INNER', '内部会员', '', 4, 0, 'money', '2023-03-01 22:02:08', 'money', '2023-03-01 22:02:13') [42102-214]
+2026-05-27 14:12:54.453741Z database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:344)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.intellij.database.remote.jdbc.helpers.JdbcHelperImpl.connect(JdbcHelperImpl.java:790)
+	at com.intellij.database.remote.jdbc.impl.RemoteDriverImpl.connect(RemoteDriverImpl.java:153)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.3.232/7]" [50000-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 32 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.3.232/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 26 more
+2026-05-27 15:25:25.583847Z database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The write format 2 is smaller than the supported format 3 [2.3.232/5]" [50000-232]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:344)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.intellij.database.remote.jdbc.helpers.JdbcHelperImpl.connect(JdbcHelperImpl.java:790)
+	at com.intellij.database.remote.jdbc.impl.RemoteDriverImpl.connect(RemoteDriverImpl.java:153)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The write format 2 is smaller than the supported format 3 [2.3.232/5]" [50000-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 32 more
+Caused by: org.h2.mvstore.MVStoreException: The write format 2 is smaller than the supported format 3 [2.3.232/5]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.FileStore.getUnsupportedWriteFormatException(FileStore.java:945)
+	at org.h2.mvstore.FileStore.processCommonHeaderAttributes(FileStore.java:547)
+	at org.h2.mvstore.RandomAccessStore.readStoreHeader(RandomAccessStore.java:227)
+	at org.h2.mvstore.FileStore.start(FileStore.java:918)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:289)
+	... 26 more
+2026-05-27 15:25:25.588854Z database: opening D:/idea2024/project/money-pos/data/money_pos
+org.h2.message.DbException: Unsupported database file version or invalid file header in file "D:/idea2024/project/money-pos/data/money_pos.mv.db" [90048-232]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.mvstore.db.Store.convertMVStoreException(Store.java:158)
+	at org.h2.mvstore.db.Store.<init>(Store.java:142)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:344)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:124)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.intellij.database.remote.jdbc.helpers.JdbcHelperImpl.connect(JdbcHelperImpl.java:790)
+	at com.intellij.database.remote.jdbc.impl.RemoteDriverImpl.connect(RemoteDriverImpl.java:153)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientConnectionException: Unsupported database file version or invalid file header in file "D:/idea2024/project/money-pos/data/money_pos.mv.db" [90048-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:690)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 27 more
+Caused by: org.h2.mvstore.MVStoreException: The write format 2 is smaller than the supported format 3 [2.3.232/5]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.mvstore.FileStore.getUnsupportedWriteFormatException(FileStore.java:945)
+	at org.h2.mvstore.FileStore.processCommonHeaderAttributes(FileStore.java:547)
+	at org.h2.mvstore.RandomAccessStore.readStoreHeader(RandomAccessStore.java:227)
+	at org.h2.mvstore.FileStore.start(FileStore.java:918)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:289)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	... 24 more
+2026-05-27 15:26:58 database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.1.210/7]" [50000-210]
+	at org.h2.message.DbException.get(DbException.java:216)
+	at org.h2.message.DbException.convert(DbException.java:414)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:120)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:3296)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:585)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:461)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:4056)
+	at org.h2.mvstore.db.Store.<init>(Store.java:129)
+	at org.h2.engine.Database.<init>(Database.java:324)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:338)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:122)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.intellij.database.remote.jdbc.helpers.JdbcHelperImpl.connect(JdbcHelperImpl.java:790)
+	at com.intellij.database.remote.jdbc.impl.RemoteDriverImpl.connect(RemoteDriverImpl.java:153)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.1.210/7]" [50000-210]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:573)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:496)
+	... 32 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.1.210/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:1004)
+	at org.h2.mvstore.FileStore.open(FileStore.java:163)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:444)
+	... 26 more
+2026-05-27 23:34:11 database: flush
+org.h2.message.DbException: General error: "org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.1.214/7]" [50000-214]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:395)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:125)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:3318)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:593)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:469)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:4082)
+	at org.h2.mvstore.db.Store.<init>(Store.java:136)
+	at org.h2.engine.Database.<init>(Database.java:324)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:338)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:122)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:364)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:206)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:476)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:115)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112)
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:160)
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:118)
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:81)
+	at org.springframework.jdbc.datasource.init.DatabasePopulatorUtils.execute(DatabasePopulatorUtils.java:52)
+	at org.springframework.boot.jdbc.init.DataSourceScriptDatabaseInitializer.runScripts(DataSourceScriptDatabaseInitializer.java:90)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.runScripts(AbstractScriptDatabaseInitializer.java:145)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyScripts(AbstractScriptDatabaseInitializer.java:107)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applySchemaScripts(AbstractScriptDatabaseInitializer.java:97)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.initializeDatabase(AbstractScriptDatabaseInitializer.java:75)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.afterPropertiesSet(AbstractScriptDatabaseInitializer.java:65)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1863)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1800)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:620)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:322)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireByType(AbstractAutowireCapableBeanFactory.java:1519)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1417)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:619)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:710)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:693)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:119)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:408)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1431)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:619)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:405)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1352)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1195)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:213)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:213)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:176)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:171)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAdaptableBeans(ServletContextInitializerBeans.java:156)
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:87)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:262)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:236)
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:53)
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4904)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1332)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1322)
+	at java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:266)
+	at java.util.concurrent.FutureTask.run(FutureTask.java)
+	at --- Async.Stack.Trace --- (captured by IntelliJ IDEA debugger)
+	at java.util.concurrent.FutureTask.<init>(FutureTask.java:132)
+	at java.util.concurrent.AbstractExecutorService.newTaskFor(AbstractExecutorService.java:102)
+	at java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:133)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:866)
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:794)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1332)
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1322)
+	at java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:266)
+	at java.util.concurrent.FutureTask.run(FutureTask.java)
+	at --- Async.Stack.Trace --- (captured by IntelliJ IDEA debugger)
+	at java.util.concurrent.FutureTask.<init>(FutureTask.java:132)
+	at java.util.concurrent.AbstractExecutorService.newTaskFor(AbstractExecutorService.java:102)
+	at java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:133)
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:866)
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:248)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:433)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:921)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:171)
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:489)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:123)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:104)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:481)
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:211)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:184)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:162)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:585)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:732)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:409)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:308)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1300)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1289)
+	at com.money.QkMoneyApplication.main(QkMoneyApplication.java:10)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.1.214/7]" [50000-214]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:554)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:477)
+	... 225 more
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: D:/idea2024/project/money-pos/data/money_pos.mv.db [2.1.214/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:1004)
+	at org.h2.mvstore.FileStore.open(FileStore.java:178)
+	at org.h2.mvstore.FileStore.open(FileStore.java:128)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:452)
+	... 219 more
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, [*]value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) )"; expected "identifier"; SQL statement:
+CREATE TABLE sys_dict_detail ( id BIGINT NOT NULL, dict VARCHAR(64) NOT NULL, value VARCHAR(32) NOT NULL, cn_desc VARCHAR(255) NOT NULL, en_desc VARCHAR(255) NOT NULL DEFAULT '', sort INT NOT NULL DEFAULT 999, hidden TINYINT NOT NULL DEFAULT 0, create_by VARCHAR(32) NOT NULL, create_time TIMESTAMP NOT NULL, update_by VARCHAR(32) NOT NULL, update_time TIMESTAMP NOT NULL, PRIMARY KEY (id) ) [42001-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1, 'permissionType', 'DIR', '目录', '', 1, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (2, 'permissionType', 'MENU', '菜单', '', 2, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (3, 'permissionType', 'BUTTON', '按钮', '', 3, 0, '', '2022-03-30 22:13:11', '', '2022-03-30 22:13:17') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418407601614850, 'memberType', 'MEMBER', '普通会员', '', 1, 0, 'money', '2023-02-25 17:49:56', 'money', '2023-02-25 17:49:56') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418527323828226, 'memberType', 'HJ_VIP', '黄金会员', '', 2, 0, 'money', '2023-02-25 17:50:25', 'money', '2023-02-25 17:50:25') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629418584148258818, 'memberType', 'BJ_VIP', '铂金会员', '', 3, 0, 'money', '2023-02-25 17:50:38', 'money', '2023-02-25 17:50:38') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745263274082306, 'goodsStatus', 'SALE', '在售', '', 1, 0, 'money', '2023-02-26 15:28:45', 'money', '2023-02-26 15:28:45') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745293364019202, 'goodsStatus', 'SOLD_OUT', '售罄', '', 2, 0, 'money', '2023-02-26 15:28:52', 'money', '2023-02-26 15:28:52') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629745331712540673, 'goodsStatus', 'UN_SHELVE', '下架', '', 3, 0, 'money', '2023-02-26 15:29:01', 'money', '2023-02-26 15:29:01') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751322239791106, 'OrderStatus', 'PAID', '已支付', '', 1, 0, 'money', '2023-02-26 15:52:49', 'money', '2023-02-26 15:52:49') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1629751418805252098, 'OrderStatus', 'RETURN', '已退单', '', 2, 0, 'money', '2023-02-26 15:53:12', 'money', '2023-02-26 15:53:20') [42102-214]
+2026-05-27 23:35:17 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "sys_dict_detail" not found; SQL statement:
+INSERT INTO `sys_dict_detail` VALUES (1630931426294759425, 'memberType', 'INNER', '内部会员', '', 4, 0, 'money', '2023-03-01 22:02:08', 'money', '2023-03-01 22:02:13') [42102-214]
+2026-05-27 23:35:32 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT id, dict, [*]value, cn_desc, en_desc, sort, hidden, create_by, create_time, update_by, update_time FROM sys_dict_detail WHERE (dict = ?) ORDER BY sort ASC"; expected "*, INTERSECTS (, NOT, EXISTS, UNIQUE, INTERSECTS"; SQL statement:
+SELECT id, dict, value, cn_desc, en_desc, sort, hidden, create_by, create_time, update_by, update_time FROM sys_dict_detail WHERE (dict = ?) ORDER BY sort ASC [42001-214]

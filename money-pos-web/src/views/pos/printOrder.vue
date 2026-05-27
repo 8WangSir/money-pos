@@ -2,7 +2,7 @@
     <div class="hidden">
         <div id="printTarget" class="relative text-center p-1" style="width: 58mm;left: -2mm">
             <template v-if="order.info">
-                <h1 class="my-3 text-base font-bold">麦尼收银</h1>
+                <h1 class="my-3 text-base font-bold">慕涵收银</h1>
                 <h2 class="text-left">单号：{{ order.info.orderNo }}</h2>
                 <h2 class="text-left">时间：{{ order.info.createTime }}</h2>
                 <div class="flex flex-col gap-3 mt-2">
@@ -47,17 +47,53 @@ import 'print-js/dist/print.css';
 
 const order = ref({})
 const contract = useUserStore().info.phone
-
 defineExpose({
-    print: async (o) => {
-        order.value = o
-        await nextTick()
-        print({
-            printable: 'printTarget',
-            type: 'html',
-            targetStyles: ['*'],
-        })
-        order.value = {}
-    }
+  print: async (o) => {
+    order.value = o
+    await nextTick()
+    print({
+      printable: 'printTarget',
+      type: 'html',
+      targetStyles: ['*'],
+      headerText: '',
+      headerClass: '',
+      showModal: false,
+      onLoadingComplete: () => {
+        // 查找并调整打印iframe的样式
+        const iframe = document.querySelector('.printJS-container')
+        if (iframe) {
+          iframe.style.width = '33.33vw'
+          iframe.style.height = '100vh'
+          iframe.style.margin = '0 auto'
+          iframe.style.left = '50%'
+          iframe.style.transform = 'translateX(-50%)'
+        }
+      },
+      style: `
+        @media print {
+          @page {
+            size: 58mm auto;
+            margin: 0;
+          }
+          body {
+            margin: 0;
+            padding: 0;
+          }
+          #printTarget {
+            width: 58mm !important;
+            margin: 0 auto;
+            padding: 2mm;
+            font-size: 12px;
+          }
+        }
+      `,
+      css: [
+        'https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css'
+      ]
+    })
+    order.value = {}
+  }
 })
+
+
 </script>

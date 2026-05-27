@@ -21,6 +21,12 @@
             <artifactId>mysql-connector-java</artifactId>
             <scope>runtime</scope>
         </dependency>
+        <!-- H2 内嵌数据库（用于发布版独立运行） -->
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <scope>runtime</scope>
+        </dependency>
         <!-- api模块 -->
         <dependency>
             <groupId>com.money</groupId>
@@ -87,6 +93,12 @@
     </dependencies>
 
     <build>
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+            </resource>
+            <!-- 将前端构建产物复制到 static 目录 -->
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
@@ -97,5 +109,6 @@
             </plugin>
         </plugins>
     </build>
+
 
 </project>

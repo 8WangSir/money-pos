@@ -24,10 +24,13 @@ spring:
   # 初始化数据库
   sql:
     init:
-      mode: embedded
+      mode: always
       schema-locations: classpath:schema-h2.sql
       data-locations: classpath:data-h2.sql
-      continue-on-error: true
+      encoding: UTF-8
+  h2:
+    console:
+      enabled: true
 
 # 关闭 Spring Boot Admin 客户端
 spring.boot.admin.client.enabled: false
@@ -69,3 +72,6 @@ money:
         - /money-pos/**
         - /
         - /api/auth/login
+logging:
+  level:
+    org.springframework.boot.sql.init: DEBUG

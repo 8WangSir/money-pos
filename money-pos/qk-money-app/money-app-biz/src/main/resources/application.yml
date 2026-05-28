@@ -13,13 +13,6 @@ spring:
   profiles:
     active: release # 默认发布环境（H2内嵌数据库）
     include: [ money ]
-  http:
-    encoding:
-      charset: UTF-8
-      enabled: true
-      force: true
-      force-request: true
-      force-response: true
 
 mybatis-plus:
  configuration:
